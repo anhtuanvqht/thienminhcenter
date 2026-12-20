@@ -3,595 +3,959 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0E7C94">
+<meta name="theme-color" content="#0B2E5E">
 <title>Thiện Minh Center - Hệ thống thẩm mỹ công nghệ cao Đà Nẵng</title>
-<meta name="claude:search" content="Trang chủ website của Thiện Minh Center, hệ thống thẩm mỹ công nghệ cao tại 89 Lê Đình Lý, Thanh Khê, Đà Nẵng. Khách xem các dịch vụ điều trị da (trị mụn, trị nám, sẹo rỗ, xóa thâm, nâng cơ HIFU, tắm trắng, triệt lông), xem hình ảnh cơ sở vật chất, kết quả trước - sau, tin tức và đặt lịch tư vấn. Giao diện màu xanh ngọc - vàng đồng, bố cục một trang dài kiểu website thẩm mỹ viện Việt Nam.">
+<meta name="claude:search" content="Trang chủ đa ngôn ngữ của Thiện Minh Center, hệ thống thẩm mỹ công nghệ cao tại 89 Lê Đình Lý, Thanh Khê, Đà Nẵng. Khách chọn tiếng Việt, Anh, Trung hoặc Hàn khi vào, xem chuyên khoa, dịch vụ điều trị da, quy trình 6 bước, cơ sở vật chất, kết quả trước sau, và để lại số điện thoại qua popup đặt lịch. Giao diện xanh dương - vàng đồng, chữ serif, bố cục giống website thẩm mỹ viện Hàn Quốc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--teal:#0E7C94;--teal-d:#075A6E;--teal-l:#E6F4F8;--gold:#C9A227;--ink:#13303a;--muted:#5b7079;--line:#dfe9ed;--radius:14px}
+:root{--navy:#07224A;--blue:#0B2E5E;--blue2:#15529C;--blue3:#2B7BD4;--blue-50:#EEF4FC;--gold:#C8A24A;--gold2:#E6CA85;--ink:#132236;--muted:#5d6e84;--line:#dfe7f2;--r:16px;
+--ff-d:"Playfair Display",Georgia,"Times New Roman",serif;--ff-b:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:16px}
+body{margin:0;font-family:var(--ff-b);color:var(--ink);background:#fff;line-height:1.68;font-size:16px;font-weight:400}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
+h1,h2,h3,.ff-d{font-family:var(--ff-d);font-weight:700;letter-spacing:.2px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-.sec{padding:64px 0}
-.sec-t{text-align:center;margin:0 0 10px;font-size:clamp(23px,3.4vw,36px);font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--teal-d)}
-.sec-s{text-align:center;color:var(--muted);max-width:760px;margin:0 auto 38px}
-.sec-t::after{content:"";display:block;width:70px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:3px}
-.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;font-size:14px;letter-spacing:.4px;text-transform:uppercase;cursor:pointer;border:0}
-.btn-p{background:linear-gradient(135deg,var(--teal),var(--teal-d));color:#fff}
-.btn-o{background:#fff;color:var(--teal-d);border:1.5px solid var(--teal)}
+.sec{padding:66px 0}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:13.5px;letter-spacing:.5px;text-transform:uppercase;cursor:pointer;border:0;font-family:var(--ff-b)}
+.btn-p{background:linear-gradient(135deg,var(--blue3),var(--blue));color:#fff}
+.btn-g{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3b2d06}
+.btn-o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.75)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.topbar{background:var(--teal-d);color:#dff1f6;font-size:13px}
-.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;padding:8px 18px}
-.topbar b{color:var(--gold)}
-.head{border-bottom:1px solid var(--line);background:#fff}
-.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 18px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand img{width:62px;height:62px;object-fit:contain}
-.brand span{display:block}
-.brand .n{font-size:21px;font-weight:800;color:var(--teal-d);letter-spacing:.5px}
-.brand .t{font-size:11px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
-.head-cta{display:flex;align-items:center;gap:14px}
-.head-cta .ph{font-size:13px;color:var(--muted)}
-.head-cta .ph b{display:block;font-size:19px;color:var(--teal);letter-spacing:.5px}
-nav{background:linear-gradient(135deg,var(--teal),var(--teal-d));position:sticky;top:0;z-index:50}
-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center}
-nav a{display:block;padding:14px 18px;color:#fff;font-size:13.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
-nav a:hover{background:rgba(255,255,255,.14)}
-@media(max-width:760px){.head-cta .ph{display:none}.brand .n{font-size:18px}nav a{padding:11px 11px;font-size:12px}}
+/* ---------- Màn chọn ngôn ngữ ---------- */
+#gate{position:fixed;inset:0;z-index:999;background:linear-gradient(140deg,var(--navy),var(--blue2));
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:24px;text-align:center}
+#gate.hide{display:none}
+#gate img{width:260px;height:auto;object-fit:contain;background:#fff;border-radius:14px;padding:14px 18px}
+#gate .gt{font-family:var(--ff-d);color:#fff;font-size:clamp(19px,3vw,27px);line-height:1.5;max-width:720px}
+#gate .gt em{display:block;font-style:normal;font-family:var(--ff-b);font-size:13px;letter-spacing:3px;
+  text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.gl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:100%;max-width:640px}
+.gl button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:14px;
+  color:#fff;padding:18px 8px;cursor:pointer;font-family:var(--ff-b);font-size:14px;font-weight:600;
+  display:flex;flex-direction:column;align-items:center;gap:8px;transition:background .2s,transform .2s}
+.gl button:hover{background:rgba(255,255,255,.22);transform:translateY(-3px)}
+.gl .fg{font-size:30px;line-height:1}
+@media(max-width:620px){.gl{grid-template-columns:repeat(2,1fr)}#gate img{width:200px;padding:10px 14px}}
 </style>
-<div class="topbar"><div class="wrap">
-  <span>📍 89 Lê Đình Lý, Q. Thanh Khê, TP. Đà Nẵng</span>
-  <span>🕗 Mở cửa <b>tất cả các ngày</b> trong tuần</span>
-  <span>☎ Hotline <b>0911 110 562</b> – <b>0345 645 793</b></span>
-</div></div>
+<div id="gate">
+  <img src="img/logo-wide.jpg" alt="Thiện Minh Center" srcset="img/sm/logo-wide.jpg 420w, img/logo-wide.jpg 700w" sizes="(max-width:860px) 160px, 240px" decoding="async">
+  <div class="gt"><em>Thiện Minh Center</em>Chọn ngôn ngữ · Select language · 选择语言 · 언어 선택</div>
+  <div class="gl">
+    <button data-lang="vi"><span class="fg">🇻🇳</span>Tiếng Việt</button>
+    <button data-lang="en"><span class="fg">🇬🇧</span>English</button>
+    <button data-lang="zh"><span class="fg">🇨🇳</span>中文</button>
+    <button data-lang="ko"><span class="fg">🇰🇷</span>한국어</button>
+  </div>
+</div>
 
+<style>
+/* ---------- Top bar + logo giữa + chọn ngôn ngữ ---------- */
+.head{background:#fff;border-bottom:1px solid var(--line)}
+.head .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:14px 18px}
+.hphone{display:inline-flex;align-items:center;gap:11px;background:var(--blue-50);border:1px solid var(--line);
+  border-radius:999px;padding:8px 18px 8px 8px}
+.hphone .ic{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--blue3),var(--blue));
+  color:#fff;display:grid;place-items:center;font-size:17px}
+.hphone small{display:block;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
+.hphone b{font-size:16px;color:var(--blue2);letter-spacing:.3px}
+.hlogo{display:block;justify-self:center}
+.hlogo img{height:60px;width:auto;object-fit:contain}
+.langwrap{justify-self:end;position:relative}
+.langbtn{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:8px 14px;cursor:pointer;font-family:var(--ff-b);font-size:13.5px;color:var(--ink)}
+.langbtn .fg{font-size:18px;line-height:1}
+.langbtn .ar{color:var(--muted);font-size:10px}
+.langmenu{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:0 14px 34px rgba(7,34,74,.16);padding:6px;min-width:168px;display:none;z-index:80}
+.langmenu.open{display:block}
+.langmenu button{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;
+  padding:9px 12px;border-radius:8px;font-family:var(--ff-b);font-size:13.5px;color:var(--ink);text-align:left}
+.langmenu button:hover{background:var(--blue-50)}
+.langmenu button[aria-current="true"]{background:var(--blue-50);font-weight:600;color:var(--blue2)}
+@media(max-width:860px){
+  .head .wrap{grid-template-columns:auto 1fr auto;gap:10px;padding:10px 14px}
+  .hphone{padding:6px;border-radius:50%}
+  .hphone .tx{display:none}
+  .hlogo img{height:40px}
+  .langbtn span.lb{display:none}
+  .langbtn{padding:7px 10px}
+}
+</style>
 <header class="head"><div class="wrap">
-  <a class="brand" href="#top">
-    <img src="img/logo.jpg" alt="Logo Thiện Minh Center" srcset="img/sm/logo.jpg 760w, img/logo.jpg 1400w" sizes="64px" decoding="async">
-    <span><span class="n">THIỆN MINH CENTER</span><span class="t">Hệ thống thẩm mỹ công nghệ cao</span></span>
+  <a class="hphone" href="tel:0911110562">
+    <span class="ic">☎</span>
+    <span class="tx"><small data-i18n="top.consult">Tư vấn &amp; đặt lịch</small><b>0911 110 562</b></span>
   </a>
-  <div class="head-cta">
-    <div class="ph">Tư vấn miễn phí<b>0911 110 562</b></div>
-    <a class="btn btn-p" href="#dat-lich">Đặt lịch ngay</a>
+  <a class="hlogo" href="#top">
+    <img src="img/logo-wide.jpg" alt="Thiện Minh Center - Hệ thống thẩm mỹ công nghệ cao" srcset="img/sm/logo-wide.jpg 420w, img/logo-wide.jpg 700w" sizes="(max-width:860px) 160px, 240px" decoding="async">
+  </a>
+  <div class="langwrap">
+    <button class="langbtn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+      <span class="fg" id="langFlag">🇻🇳</span><span class="lb" id="langName">Tiếng Việt</span><span class="ar">▼</span>
+    </button>
+    <div class="langmenu" id="langMenu">
+      <button data-lang="vi"><span>🇻🇳</span>Tiếng Việt</button>
+      <button data-lang="en"><span>🇬🇧</span>English</button>
+      <button data-lang="zh"><span>🇨🇳</span>中文</button>
+      <button data-lang="ko"><span>🇰🇷</span>한국어</button>
+    </div>
   </div>
 </div></header>
 
+<style>
+nav{background:linear-gradient(90deg,var(--navy),var(--blue2),var(--navy));position:sticky;top:0;z-index:60;
+  box-shadow:0 2px 14px rgba(7,34,74,.2)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center}
+nav a{display:block;padding:14px 17px;color:#fff;font-size:12.5px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
+@media(max-width:860px){
+  nav ul{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}
+  nav ul::-webkit-scrollbar{display:none}
+  nav li{flex:0 0 auto}
+  nav a{padding:12px 13px;font-size:11.5px;white-space:nowrap;letter-spacing:.6px}
+}
+</style>
 <nav><ul>
-  <li><a href="#top">Trang chủ</a></li>
-  <li><a href="#gioi-thieu">Giới thiệu</a></li>
-  <li><a href="#dich-vu">Dịch vụ</a></li>
-  <li><a href="#cong-nghe">Công nghệ</a></li>
-  <li><a href="#co-so">Cơ sở vật chất</a></li>
-  <li><a href="#ket-qua">Kết quả</a></li>
-  <li><a href="#tin-tuc">Tin tức</a></li>
-  <li><a href="#dat-lich">Liên hệ</a></li>
+  <li><a href="#top" data-i18n="nav.home">Trang chủ</a></li>
+  <li><a href="#gioi-thieu" data-i18n="nav.about">Giới thiệu</a></li>
+  <li><a href="#chuyen-khoa" data-i18n="nav.specialty">Chuyên khoa</a></li>
+  <li><a href="#dich-vu" data-i18n="nav.services">Dịch vụ</a></li>
+  <li><a href="#quy-trinh" data-i18n="nav.process">Quy trình</a></li>
+  <li><a href="#co-so" data-i18n="nav.facility">Cơ sở vật chất</a></li>
+  <li><a href="#ket-qua" data-i18n="nav.results">Kết quả</a></li>
+  <li><a href="#tin-tuc" data-i18n="nav.news">Tin tức</a></li>
+  <li><a href="#dat-lich" data-i18n="nav.contact">Liên hệ</a></li>
 </ul></nav>
 
 <style>
-.hero{position:relative;background:#06323d}
-.hero-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.hero-track::-webkit-scrollbar{display:none}
-.hero-slide{position:relative;min-width:100%;scroll-snap-align:start}
-.hero-slide img{width:100%;height:clamp(340px,56vw,580px);object-fit:cover;opacity:.62}
-.hero-slide::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(3,34,43,.62),rgba(3,34,43,.82));pointer-events:none}
-.hero-cap{z-index:2;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:20px}
-.hero-cap .k{font-size:12px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
-.hero-cap h1{margin:0 0 14px;font-size:clamp(26px,5vw,52px);font-weight:800;line-height:1.2;text-shadow:0 2px 20px rgba(0,0,0,.5)}
-.hero-cap p{margin:0 0 22px;max-width:640px;font-size:clamp(14px,1.8vw,18px);color:#e4f3f7}
-.hero-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.hero-nav{position:absolute;bottom:18px;left:0;right:0;display:flex;gap:9px;justify-content:center;z-index:3}
-.hero-nav button{width:36px;height:5px;border-radius:9px;border:0;background:rgba(255,255,255,.45);cursor:pointer}
-.hero-nav button[aria-current="true"]{background:var(--gold);width:52px}
+/* ---------- Ảnh bìa bo góc kiểu Seoul Center ---------- */
+.cover{padding:18px 0 0;background:linear-gradient(180deg,#fff,var(--blue-50))}
+.cover-in{max-width:1180px;margin:0 auto;padding:0 18px}
+.cover-box{border-radius:22px;overflow:hidden;background:var(--navy);box-shadow:0 22px 50px rgba(7,34,74,.25)}
+/* Ảnh bìa hiển thị trọn khung, không cắt xén */
+.cover-img{width:100%;height:auto;display:block}
+/* Dải thông điệp xoay vòng dưới ảnh bìa */
+.cover-bar{position:relative;background:linear-gradient(100deg,var(--navy),var(--blue2));color:#fff;
+  padding:26px clamp(22px,5vw,46px) 30px;display:flex;align-items:flex-end;justify-content:space-between;gap:26px;flex-wrap:wrap}
+.cb-msgs{flex:1 1 440px;min-width:0;position:relative}
+.cb-msg{display:none}
+.cb-msg.on{display:block;animation:fadeUp .5s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cb-msg .k{font-size:11px;letter-spacing:4.5px;text-transform:uppercase;color:var(--gold2);margin-bottom:9px;font-weight:600}
+.cb-msg h1{margin:0 0 9px;font-size:clamp(21px,2.9vw,33px);line-height:1.26;font-weight:600}
+.cb-msg p{margin:0;font-size:clamp(13px,1.4vw,15.5px);color:#c6dcf1;font-weight:300;max-width:620px}
+.cb-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.cb-btns{display:flex;gap:10px;flex-wrap:wrap}
+.hero-nav{display:flex;gap:8px}
+.hero-nav button{width:30px;height:4px;border-radius:9px;border:0;background:rgba(255,255,255,.4);cursor:pointer}
+.hero-nav button[aria-current="true"]{background:var(--gold2);width:46px}
+@media(max-width:860px){
+  .cover{padding:12px 0 0}
+  .cover-in{padding:0 12px}
+  .cover-box{border-radius:14px}
+  .cover-bar{padding:20px 20px 22px;gap:16px;flex-direction:column;align-items:stretch}
+  .cb-msg h1{font-size:21px}
+  .cb-side{align-items:stretch}
+  .cb-btns .btn{flex:1;text-align:center;padding:12px 14px}
+  .hero-nav{justify-content:center}
+}
 </style>
-<section class="hero" id="top">
-  <div class="hero-track" id="heroTrack">
-    <div class="hero-slide"><img src="img/lounge-1.jpg" alt="Không gian sảnh chờ Thiện Minh Center" srcset="img/sm/lounge-1.jpg 760w, img/lounge-1.jpg 1400w" sizes="100vw" decoding="async">
-      <div class="hero-cap"><div class="k">Thiện Minh Center</div>
-        <h1>Tái sinh nhan sắc<br>bằng thẩm mỹ công nghệ cao</h1>
-        <p>Nâng cơ trẻ hoá – tái cấu trúc tầng da – da liễu chuyên sâu. Phác đồ riêng cho từng làn da, thiết bị nhập khẩu, quy trình chuẩn y khoa.</p>
-        <div class="hero-btns"><a class="btn btn-p" href="#dat-lich">Đăng ký tư vấn</a><a class="btn btn-o" href="#dich-vu">Xem dịch vụ</a></div>
-      </div></div>
-    <div class="hero-slide"><img src="img/reception-1.jpg" alt="Quầy lễ tân Thiện Minh Center" srcset="img/sm/reception-1.jpg 760w, img/reception-1.jpg 1400w" sizes="100vw" decoding="async">
-      <div class="hero-cap"><div class="k">Trải nghiệm</div>
-        <h1>Soi da – Tư vấn 1:1<br>miễn phí 100%</h1>
-        <p>Lắng nghe nhu cầu thật, cá nhân hoá liệu trình, không bán thêm thứ bạn không cần.</p>
-        <div class="hero-btns"><a class="btn btn-p" href="#dat-lich">Đặt lịch soi da</a></div>
-      </div></div>
-    <div class="hero-slide"><img src="img/room-4.jpg" alt="Phòng điều trị Thiện Minh Center" srcset="img/sm/room-4.jpg 760w, img/room-4.jpg 1400w" sizes="100vw" decoding="async">
-      <div class="hero-cap"><div class="k">Chuẩn y khoa</div>
-        <h1>Phòng điều trị vô trùng<br>Kỹ thuật viên tay nghề cao</h1>
-        <p>Điều trị mụn – nám – sẹo rỗ – nâng cơ trẻ hoá theo đúng phác đồ, có theo dõi kết quả từng buổi.</p>
-        <div class="hero-btns"><a class="btn btn-p" href="#dich-vu">Khám phá liệu trình</a></div>
-      </div></div>
-  </div>
-  <div class="hero-nav" id="heroNav"></div>
-</section>
-
-<style>
-.promo{background:var(--gold);color:#fff}
-.promo .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:0 18px}
-.promo div{padding:20px 16px;text-align:center;border-right:1px solid rgba(255,255,255,.3)}
-.promo div:last-child{border:0}
-.promo b{display:block;font-size:20px;font-weight:800;letter-spacing:.5px}
-.promo span{font-size:13.5px;opacity:.95}
-@media(max-width:760px){.promo .wrap{grid-template-columns:1fr}.promo div{border-right:0;border-bottom:1px solid rgba(255,255,255,.3)}}
-</style>
-<section class="promo"><div class="wrap">
-  <div><b>Trị mụn chỉ 199K</b><span>Tặng free 1 buổi triệt lông nách</span></div>
-  <div><b>HydraSkin 14 bước 299K</b><span>Tặng massage cổ vai gáy &amp; gội đầu dưỡng sinh</span></div>
-  <div><b>Soi da &amp; tư vấn miễn phí</b><span>Đặt lịch qua hotline 0911 110 562</span></div>
-</div></section>
-
-<style>
-.about{background:linear-gradient(180deg,#fff,var(--teal-l))}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
-.about-grid img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(7,90,110,.18)}
-.about h2{font-size:clamp(23px,3.2vw,34px);text-transform:uppercase;color:var(--teal-d);margin:0 0 6px;font-weight:800}
-.about .lead{color:var(--gold);font-weight:700;letter-spacing:1px;margin-bottom:16px;text-transform:uppercase;font-size:13px}
-.about p{color:var(--muted);margin:0 0 14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
-.stat b{display:block;font-size:26px;color:var(--teal);font-weight:800}
-.stat span{font-size:12.5px;color:var(--muted)}
-@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}.stats{grid-template-columns:repeat(2,1fr)}}
-</style>
-<section class="sec about" id="gioi-thieu"><div class="wrap">
-  <div class="about-grid">
-    <div>
-      <div class="lead">Về chúng tôi</div>
-      <h2>Thiện Minh Center</h2>
-      <p>Thiện Minh Center là hệ thống thẩm mỹ công nghệ cao đặt tại <b>89 Lê Đình Lý, quận Thanh Khê, TP. Đà Nẵng</b> – nơi nâng tầm nhan sắc với công nghệ thẩm mỹ tiên tiến, dịch vụ tận tâm và hiệu quả vượt mong đợi.</p>
-      <p>Mỗi khách hàng đến đây đều được soi da, tư vấn 1:1 và nhận một phác đồ riêng – không áp dụng chung một liệu trình cho mọi làn da. Toàn bộ thiết bị được nhập khẩu, quy trình thực hiện bám theo chuẩn y khoa, có theo dõi kết quả qua từng buổi.</p>
-      <p>Trung tâm đã ký kết hợp tác chuyên môn với đối tác y tế Hàn Quốc – Thượng Hải và được vinh danh <b>Top thương hiệu làm đẹp xuất sắc 2026</b> tại The Face Beauty Vietnam.</p>
-      <div class="stats">
-        <div class="stat"><b>7.5K+</b><span>Người theo dõi fanpage</span></div>
-        <div class="stat"><b>1:1</b><span>Tư vấn &amp; soi da</span></div>
-        <div class="stat"><b>100%</b><span>Phác đồ cá nhân hoá</span></div>
-        <div class="stat"><b>2026</b><span>Top thương hiệu làm đẹp</span></div>
+<section class="cover" id="top"><div class="cover-in"><div class="cover-box">
+  <img class="cover-img" src="img/cover.jpg" alt="Thiện Minh Center - Thẩm mỹ công nghệ cao, nơi tái sinh nhan sắc" fetchpriority="high" srcset="img/sm/cover.jpg 900w, img/cover.jpg 1800w" sizes="(max-width:1180px) 100vw, 1144px" decoding="async">
+  <div class="cover-bar">
+    <div class="cb-msgs" id="cbMsgs">
+      <div class="cb-msg on">
+        <div class="k" data-i18n="hero1.k">Thiện Minh Center</div>
+        <h1 data-i18n="hero1.h">Tái sinh nhan sắc bằng thẩm mỹ công nghệ cao</h1>
+        <p data-i18n="hero1.p">Nâng cơ trẻ hoá – tái cấu trúc tầng da – da liễu chuyên sâu. Phác đồ riêng cho từng làn da.</p>
+      </div>
+      <div class="cb-msg">
+        <div class="k" data-i18n="hero2.k">Trải nghiệm</div>
+        <h1 data-i18n="hero2.h">Soi da – Tư vấn 1:1 miễn phí</h1>
+        <p data-i18n="hero2.p">Lắng nghe nhu cầu thật, cá nhân hoá liệu trình, không bán thêm thứ bạn không cần.</p>
+      </div>
+      <div class="cb-msg">
+        <div class="k" data-i18n="hero3.k">Chuẩn y khoa</div>
+        <h1 data-i18n="hero3.h">Phòng điều trị vô trùng, kỹ thuật viên tay nghề cao</h1>
+        <p data-i18n="hero3.p">Mụn – nám – sẹo rỗ – nâng cơ trẻ hoá, thực hiện đúng phác đồ và theo dõi từng buổi.</p>
       </div>
     </div>
-    <img src="img/facade.jpg" alt="Toà nhà Thiện Minh Center tại Đà Nẵng" loading="lazy" srcset="img/sm/facade.jpg 760w, img/facade.jpg 1400w" sizes="(max-width:860px) 100vw, 50vw" decoding="async">
+    <div class="cb-side">
+      <div class="cb-btns">
+        <a class="btn btn-g" href="#dat-lich" data-i18n="hero.btn1">Đăng ký tư vấn</a>
+        <a class="btn btn-o" href="#dich-vu" data-i18n="hero.btn2">Xem dịch vụ</a>
+      </div>
+      <div class="hero-nav" id="heroNav"></div>
+    </div>
+  </div>
+</div></div></section>
+
+<style>
+/* ---------- Dải 5 cam kết ---------- */
+.trust{background:var(--blue-50);padding:26px 0 56px}
+.trust-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:#fff;border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;box-shadow:0 10px 26px rgba(7,34,74,.07)}
+.trust-grid div{display:flex;gap:12px;align-items:center;padding:20px 16px;border-right:1px solid var(--line);font-size:13.5px;line-height:1.5}
+.trust-grid div:last-child{border-right:0}
+.trust-grid i{flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));
+  color:#fff;display:grid;place-items:center;font-style:normal;font-size:18px}
+@media(max-width:980px){.trust-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-grid div{border-bottom:1px solid var(--line)}
+  .trust-grid div:nth-child(2n){border-right:0}
+  .trust-grid div:last-child{grid-column:1/-1;border-bottom:0}}
+@media(max-width:560px){.trust-grid{grid-template-columns:1fr}
+  .trust-grid div{border-right:0}
+  .trust-grid div:last-child{grid-column:auto}}
+</style>
+<section class="trust"><div class="wrap"><div class="trust-grid">
+  <div><i>✦</i><span data-i18n="trust1">Bác sĩ &amp; kỹ thuật viên đào tạo bài bản</span></div>
+  <div><i>✦</i><span data-i18n="trust2">Phác đồ cá nhân hoá từng làn da</span></div>
+  <div><i>✦</i><span data-i18n="trust3">Máy móc nhập khẩu, công nghệ cao</span></div>
+  <div><i>✦</i><span data-i18n="trust4">Quy trình vô trùng chuẩn y khoa</span></div>
+  <div><i>✦</i><span data-i18n="trust5">Theo dõi &amp; chăm sóc sau liệu trình</span></div>
+</div></div></section>
+
+<style>
+/* ---------- Tiêu đề section kiểu Seoul Center ---------- */
+.st{text-align:center;margin:0 0 10px;font-size:clamp(23px,3.3vw,36px);color:var(--blue);font-weight:600;
+  display:flex;align-items:center;justify-content:center;gap:18px}
+.st::before,.st::after{content:"";height:1px;flex:0 1 110px;background:linear-gradient(90deg,transparent,var(--gold))}
+.st::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.ss{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 40px;font-size:15px;font-weight:300}
+@media(max-width:700px){.st{gap:10px;font-size:21px}.st::before,.st::after{flex-basis:30px}.ss{font-size:13.5px;margin-bottom:26px}}
+</style>
+
+<style>
+/* ---------- Giới thiệu ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-grid img{border-radius:var(--r);box-shadow:0 18px 40px rgba(7,34,74,.16)}
+.about .k{color:var(--gold);font-weight:600;letter-spacing:2.6px;margin-bottom:12px;text-transform:uppercase;font-size:11.5px}
+.about h2{font-size:clamp(23px,3.1vw,34px);color:var(--blue);margin:0 0 16px;font-weight:600}
+.about p{color:var(--muted);margin:0 0 14px;font-weight:300}
+.about p b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.stat{background:var(--blue-50);border:1px solid var(--line);border-radius:12px;padding:16px 8px;text-align:center}
+.stat b{display:block;font-family:var(--ff-d);font-size:25px;color:var(--blue2)}
+.stat span{font-size:11.5px;color:var(--muted)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:26px}
+  .about-grid img{max-height:330px;object-fit:cover;object-position:center 35%}
+  .stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="sec about" id="gioi-thieu"><div class="wrap"><div class="about-grid">
+  <div>
+    <div class="k" data-i18n="about.k">Về chúng tôi</div>
+    <h2 data-i18n="about.h">Thiện Minh Center</h2>
+    <p data-i18n="about.p1">Hệ thống thẩm mỹ công nghệ cao tại 89 Lê Đình Lý, quận Thanh Khê, TP. Đà Nẵng – nơi nâng tầm nhan sắc với công nghệ tiên tiến, dịch vụ tận tâm và hiệu quả vượt mong đợi.</p>
+    <p data-i18n="about.p2">Mỗi khách hàng đều được soi da, tư vấn 1:1 và nhận một phác đồ riêng – không áp dụng chung một liệu trình cho mọi làn da. Thiết bị nhập khẩu, quy trình bám chuẩn y khoa, kết quả theo dõi qua từng buổi.</p>
+    <p data-i18n="about.p3">Trung tâm đã ký kết hợp tác chuyên môn với đối tác y tế Hàn Quốc – Thượng Hải và được vinh danh Top thương hiệu làm đẹp xuất sắc 2026 tại The Face Beauty Vietnam.</p>
+    <div class="stats">
+      <div class="stat"><b>7.5K+</b><span data-i18n="stat1">Theo dõi fanpage</span></div>
+      <div class="stat"><b>1:1</b><span data-i18n="stat2">Tư vấn &amp; soi da</span></div>
+      <div class="stat"><b>100%</b><span data-i18n="stat3">Phác đồ cá nhân hoá</span></div>
+      <div class="stat"><b>2026</b><span data-i18n="stat4">Top thương hiệu làm đẹp</span></div>
+    </div>
+  </div>
+  <img src="img/facade.jpg" alt="Toà nhà Thiện Minh Center" loading="lazy" srcset="img/sm/facade.jpg 760w, img/facade.jpg 1400w" sizes="(max-width:860px) 100vw, 50vw" decoding="async">
+</div></div></section>
+
+<style>
+/* ---------- Chuyên khoa: 3 cột ---------- */
+.spec{background:var(--blue-50)}
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.spec-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 10px 26px rgba(7,34,74,.07)}
+.spec-card>img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.spec-head{background:linear-gradient(135deg,var(--blue2),var(--navy));color:#fff;padding:16px;text-align:center}
+.spec-head h3{margin:0;font-size:17px;text-transform:uppercase;letter-spacing:.8px;font-weight:600}
+.spec-head small{display:block;color:var(--gold2);font-size:11.5px;margin-top:5px;font-family:var(--ff-b);letter-spacing:.4px}
+.spec-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:11px;flex:1}
+.spec-body ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1}
+.spec-body li{display:flex;gap:10px;font-size:14.5px;align-items:flex-start}
+.spec-body li::before{content:"◆";color:var(--gold);font-size:10px;margin-top:5px}
+.spec-body .btn{align-self:flex-start;margin-top:4px}
+@media(max-width:980px){.spec-grid{grid-template-columns:1fr;gap:16px}}
+</style>
+<section class="sec spec" id="chuyen-khoa"><div class="wrap">
+  <h2 class="st" data-i18n="spec.t">Chuyên khoa</h2>
+  <p class="ss" data-i18n="spec.s">Ba nhóm điều trị chính tại trung tâm, mỗi nhóm có phòng và thiết bị riêng.</p>
+  <div class="spec-grid">
+    <article class="spec-card">
+      <img src="img/tech-2.jpg" alt="Chăm sóc da chuyên sâu" loading="lazy" srcset="img/sm/tech-2.jpg 760w, img/tech-2.jpg 1400w" sizes="(max-width:980px) 100vw, 33vw" decoding="async">
+      <div class="spec-head"><h3 data-i18n="spec1.t">Chăm sóc da</h3><small data-i18n="spec1.m">Thực hiện tại phòng chăm sóc da</small></div>
+      <div class="spec-body"><ul>
+        <li data-i18n="spec1.a">HydraSkin Therapy 14 bước</li>
+        <li data-i18n="spec1.b">Lấy nhân mụn chuẩn y khoa</li>
+        <li data-i18n="spec1.c">Tắm trắng bật tone</li>
+      </ul><a class="btn btn-p" href="#dich-vu" data-i18n="spec.btn">Xem chi tiết</a></div>
+    </article>
+    <article class="spec-card">
+      <img src="img/tech-1.jpg" alt="Da liễu thẩm mỹ công nghệ cao" loading="lazy" srcset="img/sm/tech-1.jpg 760w, img/tech-1.jpg 1400w" sizes="(max-width:980px) 100vw, 33vw" decoding="async">
+      <div class="spec-head"><h3 data-i18n="spec2.t">Da liễu – Công nghệ cao</h3><small data-i18n="spec2.m">Thực hiện tại phòng điều trị da</small></div>
+      <div class="spec-body"><ul>
+        <li data-i18n="spec2.a">Laser trị nám Picosure</li>
+        <li data-i18n="spec2.b">Laser cải thiện sẹo rỗ</li>
+        <li data-i18n="spec2.c">IPRF điều trị nám</li>
+      </ul><a class="btn btn-p" href="#dich-vu" data-i18n="spec.btn">Xem chi tiết</a></div>
+    </article>
+    <article class="spec-card">
+      <img src="img/tech-3.jpg" alt="Nâng cơ trẻ hoá" loading="lazy" srcset="img/sm/tech-3.jpg 760w, img/tech-3.jpg 1400w" sizes="(max-width:980px) 100vw, 33vw" decoding="async">
+      <div class="spec-head"><h3 data-i18n="spec3.t">Nâng cơ – Trẻ hoá</h3><small data-i18n="spec3.m">Thực hiện tại phòng trị liệu</small></div>
+      <div class="spec-body"><ul>
+        <li data-i18n="spec3.a">Nâng cơ HIFU Focus Dual</li>
+        <li data-i18n="spec3.b">Gom gọn nọng cằm</li>
+        <li data-i18n="spec3.c">Trẻ hoá da không xâm lấn</li>
+      </ul><a class="btn btn-p" href="#dich-vu" data-i18n="spec.btn">Xem chi tiết</a></div>
+    </article>
   </div>
 </div></section>
 
 <style>
+/* ---------- Dịch vụ nổi bật ---------- */
 .sv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.sv{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.sv:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(7,90,110,.16)}
-.sv-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:#eef6f9}
+.sv{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(7,34,74,.16)}
+.sv-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--blue-50)}
 .sv-img img{width:100%;height:100%;object-fit:cover}
-.sv-price{position:absolute;top:10px;left:10px;background:var(--gold);color:#fff;font-size:12px;font-weight:800;padding:5px 11px;border-radius:999px;letter-spacing:.4px}
-.sv-body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
-.sv-body h3{margin:0;font-size:16.5px;font-weight:800;color:var(--teal-d);text-transform:uppercase;letter-spacing:.3px}
-.sv-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.sv-price{position:absolute;top:10px;left:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));
+  color:#3b2d06;font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:999px}
+.sv-body{padding:16px 15px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.sv-body h3{margin:0;font-size:16.5px;color:var(--blue);font-weight:600;line-height:1.35}
+.sv-body p{margin:0;font-size:13.5px;color:var(--muted);flex:1;font-weight:300}
 .sv-act{display:flex;gap:8px;flex-wrap:wrap}
-.sv-act a{font-size:12px;padding:9px 15px}
+.sv-act a{font-size:11.5px;padding:9px 15px}
+.sv-act .btn-l{background:#fff;color:var(--blue2);border:1.5px solid var(--blue3)}
 @media(max-width:1000px){.sv-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.sv-grid{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="dich-vu"><div class="wrap">
-  <h2 class="sec-t">Các dịch vụ nổi bật</h2>
-  <p class="sec-s">Điều trị da chuyên sâu – nâng cơ trẻ hoá – chăm sóc body. Giá niêm yết theo chương trình đang chạy tại trung tâm, vui lòng gọi hotline để được báo giá chính xác theo tình trạng da.</p>
+  <h2 class="st" data-i18n="sv.t">Dịch vụ nổi bật</h2>
+  <p class="ss" data-i18n="sv.s">Giá niêm yết theo chương trình đang chạy. Gọi hotline để được báo giá chính xác theo tình trạng da.</p>
   <div class="sv-grid">
-
-    <article class="sv"><div class="sv-img"><span class="sv-price">từ 49K</span><img src="img/sv-mun.jpg" alt="Lấy nhân mụn chuẩn y khoa" loading="lazy" srcset="img/sm/sv-mun.jpg 760w, img/sv-mun.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Lấy nhân mụn chuẩn y khoa</h3>
-        <p>Quy trình 15 bước: làm sạch, xông, lấy nhân, sát khuẩn, điện di – ánh sáng sinh học. Không để lại sẹo, không thâm da.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><span class="sv-price">từ 199K</span><img src="img/sv-trimun.jpg" alt="Trị mụn tận gốc" loading="lazy" srcset="img/sm/sv-trimun.jpg 760w, img/sv-trimun.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Trị mụn tận gốc</h3>
-        <p>Phác đồ chuẩn khoa học với dược mỹ phẩm Châu Âu, chiếu đèn kháng khuẩn làm dịu da. Đang tặng kèm 1 buổi triệt lông nách.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><img src="img/sv-picosure.jpg" alt="Công nghệ trị nám Picosure" loading="lazy" srcset="img/sm/sv-picosure.jpg 760w, img/sv-picosure.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Trị nám – Picosure</h3>
-        <p>Phá vỡ sắc tố bằng xung siêu ngắn, tác động đúng tầng da, hạn chế tổn thương mô lành – da sáng đều, nám mờ dần.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><span class="sv-price">từ 499K</span><img src="img/sv-seo.jpg" alt="Laser điều trị sẹo rỗ" loading="lazy" srcset="img/sm/sv-seo.jpg 760w, img/sv-seo.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Laser cải thiện sẹo rỗ</h3>
-        <p>Kích thích tái tạo collagen, làm đầy đáy sẹo theo từng cấp độ. Có đánh giá trước – sau mỗi liệu trình.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><span class="sv-price">từ 499K</span><img src="img/sv-hifu.jpg" alt="Nâng cơ HIFU Focus Dual" loading="lazy" srcset="img/sm/sv-hifu.jpg 760w, img/sv-hifu.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Nâng cơ HIFU</h3>
-        <p>Siêu âm hội tụ Focus Dual tác động sâu lớp SMAS – nâng cơ, gom gọn đường viền hàm, trẻ hoá không dao kéo.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><span class="sv-price">từ 299K</span><img src="img/sv-hydraskin.jpg" alt="Hydraskin Therapy chăm sóc da" loading="lazy" srcset="img/sm/sv-hydraskin.jpg 760w, img/sv-hydraskin.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>HydraSkin Therapy</h3>
-        <p>Trọn gói 14 bước: soi da, làm sạch đa tầng H2O, massage nâng cơ, phun Oxy, mặt nạ Collagen vàng, điện di trẻ hoá. Tặng gội đầu dưỡng sinh.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><span class="sv-price">từ 99K</span><img src="img/sv-tham.jpg" alt="Xóa thâm khử sạm công nghệ cao" loading="lazy" srcset="img/sm/sv-tham.jpg 760w, img/sv-tham.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Xoá thâm – khử sạm</h3>
-        <p>Xử lý thâm mụn, thâm vùng nách – bẹn – khuỷu, trả lại nền da sáng đều màu sau từng buổi.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
-    <article class="sv"><div class="sv-img"><img src="img/sv-tamtrang.jpg" alt="Tắm trắng bật tone" loading="lazy" srcset="img/sm/sv-tamtrang.jpg 760w, img/sv-tamtrang.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"></div>
-      <div class="sv-body"><h3>Tắm trắng 2–3 tone</h3>
-        <p>Bật tone ngay liệu trình đầu, không bong tróc, không bắt nắng – phù hợp cả da nhạy cảm.</p>
-        <div class="sv-act"><a class="btn btn-p" href="tel:0911110562">Gọi tư vấn</a><a class="btn btn-o" href="#dat-lich">Tìm hiểu thêm</a></div></div></article>
-
+    <article class="sv"><div class="sv-img"><span class="sv-price">49K</span><img src="img/sv-mun.jpg" alt="Lấy nhân mụn chuẩn y khoa" loading="lazy" srcset="img/sm/sv-mun.jpg 760w, img/sv-mun.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv1.t">Lấy nhân mụn chuẩn y khoa</h3><p data-i18n="sv1.d">Quy trình 15 bước: làm sạch, xông, lấy nhân, sát khuẩn, điện di và ánh sáng sinh học.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><span class="sv-price">199K</span><img src="img/sv-trimun.jpg" alt="Trị mụn tận gốc" loading="lazy" srcset="img/sm/sv-trimun.jpg 760w, img/sv-trimun.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv2.t">Trị mụn tận gốc</h3><p data-i18n="sv2.d">Phác đồ chuẩn khoa học với dược mỹ phẩm Châu Âu, chiếu đèn kháng khuẩn làm dịu da.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><img src="img/sv-picosure.jpg" alt="Trị nám Picosure" loading="lazy" srcset="img/sm/sv-picosure.jpg 760w, img/sv-picosure.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv3.t">Trị nám – Picosure</h3><p data-i18n="sv3.d">Phá vỡ sắc tố bằng xung siêu ngắn, đúng tầng da, hạn chế tổn thương mô lành.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><span class="sv-price">499K</span><img src="img/sv-seo.jpg" alt="Laser cải thiện sẹo rỗ" loading="lazy" srcset="img/sm/sv-seo.jpg 760w, img/sv-seo.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv4.t">Laser cải thiện sẹo rỗ</h3><p data-i18n="sv4.d">Kích thích tái tạo collagen, làm đầy đáy sẹo theo từng cấp độ, có đánh giá trước – sau.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><span class="sv-price">499K</span><img src="img/sv-hifu.jpg" alt="Nâng cơ HIFU" loading="lazy" srcset="img/sm/sv-hifu.jpg 760w, img/sv-hifu.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv5.t">Nâng cơ HIFU</h3><p data-i18n="sv5.d">Siêu âm hội tụ Focus Dual tác động lớp SMAS, gom gọn đường viền hàm, không dao kéo.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><span class="sv-price">299K</span><img src="img/sv-hydraskin.jpg" alt="HydraSkin Therapy" loading="lazy" srcset="img/sm/sv-hydraskin.jpg 760w, img/sv-hydraskin.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv6.t">HydraSkin Therapy</h3><p data-i18n="sv6.d">Trọn gói 14 bước: soi da, làm sạch đa tầng H2O, massage nâng cơ, phun Oxy, mặt nạ Collagen vàng.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><span class="sv-price">99K</span><img src="img/sv-tham.jpg" alt="Xoá thâm khử sạm" loading="lazy" srcset="img/sm/sv-tham.jpg 760w, img/sv-tham.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv7.t">Xoá thâm – khử sạm</h3><p data-i18n="sv7.d">Xử lý thâm mụn, thâm vùng nách – bẹn – khuỷu, trả lại nền da sáng đều màu.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
+    <article class="sv"><div class="sv-img"><img src="img/sv-tamtrang.jpg" alt="Tắm trắng bật tone" loading="lazy" srcset="img/sm/sv-tamtrang.jpg 760w, img/sv-tamtrang.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+      <div class="sv-body"><h3 data-i18n="sv8.t">Tắm trắng 2–3 tone</h3><p data-i18n="sv8.d">Bật tone ngay liệu trình đầu, không bong tróc, không bắt nắng, hợp cả da nhạy cảm.</p>
+      <div class="sv-act"><a class="btn btn-p" href="tel:0911110562" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
   </div>
 </div></section>
 
 <style>
-.why{background:var(--teal-d);color:#eaf7fb}
-.why .sec-t{color:#fff}
-.why .sec-t::after{background:var(--gold)}
-.why-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:42px;align-items:center}
-.why-list{display:grid;gap:16px}
-.why-item{display:flex;gap:15px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:16px}
-.why-item i{flex:0 0 42px;height:42px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
-.why-item h4{margin:0 0 4px;font-size:16px;color:#fff}
-.why-item p{margin:0;font-size:14px;color:#c8e4ec}
-.why-pic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.why-pic img{border-radius:12px;height:100%;object-fit:cover;aspect-ratio:3/4}
-@media(max-width:900px){.why-grid{grid-template-columns:1fr}}
+/* ---------- Quy trình 6 bước ---------- */
+.proc{background:linear-gradient(160deg,var(--navy),var(--blue2));color:#dce9f7}
+.proc .st{color:#fff}
+.proc .st::before{background:linear-gradient(90deg,transparent,var(--gold2))}
+.proc .st::after{background:linear-gradient(90deg,var(--gold2),transparent)}
+.proc .ss{color:#aec8e4}
+.proc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:22px 20px;position:relative}
+.step b{font-family:var(--ff-d);font-size:34px;color:var(--gold2);line-height:1;display:block;margin-bottom:10px;opacity:.85}
+.step h4{margin:0 0 7px;font-size:16px;color:#fff;font-family:var(--ff-b);font-weight:600}
+.step p{margin:0;font-size:13.5px;color:#b9d2ea;font-weight:300}
+@media(max-width:980px){.proc-grid{grid-template-columns:repeat(2,1fr);gap:12px}.step{padding:16px}}
+@media(max-width:560px){.proc-grid{grid-template-columns:1fr}}
 </style>
-<section class="sec why" id="cong-nghe"><div class="wrap">
-  <h2 class="sec-t">Vì sao chọn Thiện Minh Center</h2>
-  <p class="sec-s" style="color:#bcdfe9">Thiết bị, con người và quy trình – ba thứ quyết định kết quả của một liệu trình da.</p>
-  <div class="why-grid">
-    <div class="why-list">
-      <div class="why-item"><i>1</i><div><h4>Máy móc nhập khẩu, công nghệ cao</h4><p>Picosure, HIFU Focus Dual, Laser, IPRF, Hydraskin… đầu tư đồng bộ và được bảo trì định kỳ.</p></div></div>
-      <div class="why-item"><i>2</i><div><h4>Đội ngũ bác sĩ – kỹ thuật viên được đào tạo bài bản</h4><p>Thao tác theo quy trình chuẩn y khoa, vô trùng từng bước, có người theo sát suốt liệu trình.</p></div></div>
-      <div class="why-item"><i>3</i><div><h4>Phác đồ cá nhân hoá</h4><p>Soi da trước khi tư vấn. Mỗi tình trạng da một lộ trình riêng, không gom chung gói đại trà.</p></div></div>
-      <div class="why-item"><i>4</i><div><h4>Không gian riêng tư, dược mỹ phẩm chính hãng</h4><p>Phòng điều trị tách biệt, sản phẩm có nguồn gốc rõ ràng, giá niêm yết công khai.</p></div></div>
-    </div>
-    <div class="why-pic">
-      <img src="img/tech-1.jpg" alt="Soi da và tư vấn bằng thiết bị công nghệ" loading="lazy" srcset="img/sm/tech-1.jpg 760w, img/tech-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async">
-      <img src="img/tech-2.jpg" alt="Kỹ thuật viên thực hiện liệu trình chăm sóc da" loading="lazy" srcset="img/sm/tech-2.jpg 760w, img/tech-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async">
-    </div>
+<section class="sec proc" id="quy-trinh"><div class="wrap">
+  <h2 class="st" data-i18n="proc.t">Quy trình chuẩn hoá</h2>
+  <p class="ss" data-i18n="proc.s">Sáu bước áp dụng cho mọi khách hàng, không bỏ bước dù là dịch vụ nhỏ nhất.</p>
+  <div class="proc-grid">
+    <div class="step"><b>01</b><h4 data-i18n="p1.t">Tiếp nhận &amp; tìm hiểu nhu cầu</h4><p data-i18n="p1.d">Ghi nhận mong muốn, tình trạng hiện tại, tiền sử dị ứng và những điều cần lưu ý.</p></div>
+    <div class="step"><b>02</b><h4 data-i18n="p2.t">Soi da, đánh giá tình trạng</h4><p data-i18n="p2.d">Soi da bằng thiết bị công nghệ cao để nhìn rõ tầng sâu, không đoán bằng mắt thường.</p></div>
+    <div class="step"><b>03</b><h4 data-i18n="p3.t">Tư vấn phác đồ phù hợp</h4><p data-i18n="p3.d">Đề xuất liệu trình, số buổi, thời gian thực hiện và kết quả dự kiến, báo giá rõ ràng.</p></div>
+    <div class="step"><b>04</b><h4 data-i18n="p4.t">Kiểm tra an toàn trước khi làm</h4><p data-i18n="p4.d">Với dịch vụ cần chuyên môn sâu, khách được sàng lọc các yếu tố nguy cơ trước khi tiến hành.</p></div>
+    <div class="step"><b>05</b><h4 data-i18n="p5.t">Thực hiện theo quy trình chuẩn</h4><p data-i18n="p5.d">Thao tác trong điều kiện vô khuẩn, dụng cụ tiệt trùng, đúng thứ tự từng bước.</p></div>
+    <div class="step"><b>06</b><h4 data-i18n="p6.t">Hướng dẫn chăm sóc &amp; theo dõi</h4><p data-i18n="p6.d">Dặn dò chăm sóc tại nhà, hẹn lịch tái khám và ghi nhận tiến triển qua từng buổi.</p></div>
   </div>
 </div></section>
 
 <style>
+/* ---------- Cơ sở vật chất ---------- */
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gal figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:#000}
+.gal figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:var(--navy)}
 .gal figure img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
 .gal figure:hover img{transform:scale(1.07)}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-size:12.5px;
+  font-weight:600;letter-spacing:.5px;text-transform:uppercase;background:linear-gradient(transparent,rgba(7,34,74,.85))}
 .gal .wide{grid-column:span 2}
-@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr)}.gal .wide{grid-column:span 2}}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:9px}.gal figcaption{font-size:10.5px;padding:16px 8px 7px}}
 </style>
-<section class="sec" id="co-so" style="background:var(--teal-l)"><div class="wrap">
-  <h2 class="sec-t">Hình ảnh cơ sở vật chất</h2>
-  <p class="sec-s">Toàn bộ không gian được thiết kế theo hướng nghỉ dưỡng: sảnh chờ rộng, phòng điều trị riêng biệt, lối đi tách luồng khách.</p>
+<section class="sec" id="co-so" style="background:var(--blue-50)"><div class="wrap">
+  <h2 class="st" data-i18n="fac.t">Cơ sở vật chất</h2>
+  <p class="ss" data-i18n="fac.s">Không gian thiết kế theo hướng nghỉ dưỡng: sảnh chờ rộng, phòng điều trị riêng biệt, lối đi tách luồng.</p>
   <div class="gal">
-    <figure class="wide"><img src="img/lounge-2.jpg" alt="Khu sảnh chờ" loading="lazy" srcset="img/sm/lounge-2.jpg 760w, img/lounge-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Sảnh chờ</figcaption></figure>
-    <figure><img src="img/lobby.jpg" alt="Khu tiếp đón" loading="lazy" srcset="img/sm/lobby.jpg 760w, img/lobby.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Khu tiếp đón</figcaption></figure>
-    <figure><img src="img/reception-1.jpg" alt="Quầy lễ tân" loading="lazy" srcset="img/sm/reception-1.jpg 760w, img/reception-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Quầy lễ tân</figcaption></figure>
-    <figure><img src="img/room-4.jpg" alt="Phòng điều trị" loading="lazy" srcset="img/sm/room-4.jpg 760w, img/room-4.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Phòng điều trị</figcaption></figure>
-    <figure><img src="img/room-5.jpg" alt="Phòng lưu trú" loading="lazy" srcset="img/sm/room-5.jpg 760w, img/room-5.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Phòng lưu trú</figcaption></figure>
-    <figure><img src="img/room-6.jpg" alt="Phòng chăm sóc da" loading="lazy" srcset="img/sm/room-6.jpg 760w, img/room-6.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Phòng chăm sóc da</figcaption></figure>
-    <figure><img src="img/room-7.jpg" alt="Phòng trị liệu đôi" loading="lazy" srcset="img/sm/room-7.jpg 760w, img/room-7.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Phòng trị liệu đôi</figcaption></figure>
-    <figure><img src="img/room-3.jpg" alt="Phòng tư vấn riêng" loading="lazy" srcset="img/sm/room-3.jpg 760w, img/room-3.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Phòng tư vấn</figcaption></figure>
-    <figure><img src="img/room-8.jpg" alt="Phòng VIP" loading="lazy" srcset="img/sm/room-8.jpg 760w, img/room-8.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Phòng VIP</figcaption></figure>
-    <figure class="wide"><img src="img/bar.jpg" alt="Khu lounge" loading="lazy" srcset="img/sm/bar.jpg 760w, img/bar.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Khu lounge &amp; nghỉ ngơi</figcaption></figure>
-    <figure><img src="img/room-2.jpg" alt="Hành lang trung tâm" loading="lazy" srcset="img/sm/room-2.jpg 760w, img/room-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Hành lang</figcaption></figure>
-    <figure><img src="img/private.jpg" alt="Không gian chăm sóc riêng tư" loading="lazy" srcset="img/sm/private.jpg 760w, img/private.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption>Không gian riêng tư</figcaption></figure>
+    <figure class="wide"><img src="img/lounge-2.jpg" alt="Sảnh chờ" loading="lazy" srcset="img/sm/lounge-2.jpg 760w, img/lounge-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g1">Sảnh chờ</figcaption></figure>
+    <figure><img src="img/lobby.jpg" alt="Khu tiếp đón" loading="lazy" srcset="img/sm/lobby.jpg 760w, img/lobby.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g2">Khu tiếp đón</figcaption></figure>
+    <figure><img src="img/reception-1.jpg" alt="Quầy lễ tân" loading="lazy" srcset="img/sm/reception-1.jpg 760w, img/reception-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g3">Quầy lễ tân</figcaption></figure>
+    <figure><img src="img/room-4.jpg" alt="Phòng điều trị" loading="lazy" srcset="img/sm/room-4.jpg 760w, img/room-4.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g4">Phòng điều trị</figcaption></figure>
+    <figure><img src="img/room-5.jpg" alt="Phòng lưu trú" loading="lazy" srcset="img/sm/room-5.jpg 760w, img/room-5.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g5">Phòng lưu trú</figcaption></figure>
+    <figure><img src="img/room-6.jpg" alt="Phòng chăm sóc da" loading="lazy" srcset="img/sm/room-6.jpg 760w, img/room-6.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g6">Phòng chăm sóc da</figcaption></figure>
+    <figure><img src="img/room-7.jpg" alt="Phòng trị liệu đôi" loading="lazy" srcset="img/sm/room-7.jpg 760w, img/room-7.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g7">Phòng trị liệu đôi</figcaption></figure>
+    <figure><img src="img/room-3.jpg" alt="Phòng tư vấn" loading="lazy" srcset="img/sm/room-3.jpg 760w, img/room-3.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g8">Phòng tư vấn</figcaption></figure>
+    <figure><img src="img/room-8.jpg" alt="Phòng VIP" loading="lazy" srcset="img/sm/room-8.jpg 760w, img/room-8.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g9">Phòng VIP</figcaption></figure>
+    <figure class="wide"><img src="img/bar.jpg" alt="Khu lounge" loading="lazy" srcset="img/sm/bar.jpg 760w, img/bar.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g10">Khu lounge &amp; nghỉ ngơi</figcaption></figure>
+    <figure><img src="img/room-2.jpg" alt="Hành lang" loading="lazy" srcset="img/sm/room-2.jpg 760w, img/room-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g11">Hành lang</figcaption></figure>
+    <figure><img src="img/private.jpg" alt="Không gian riêng tư" loading="lazy" srcset="img/sm/private.jpg 760w, img/private.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption data-i18n="g12">Không gian riêng tư</figcaption></figure>
   </div>
 </div></section>
 
 <style>
+/* ---------- Kết quả ---------- */
 .ba{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .ba figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-.ba figcaption{padding:12px 14px;font-size:13.5px;color:var(--muted)}
-.ba figcaption b{display:block;color:var(--teal-d);font-size:15px;margin-bottom:2px}
-.note{margin-top:22px;text-align:center;font-size:13px;color:var(--muted);font-style:italic}
-@media(max-width:900px){.ba{grid-template-columns:repeat(2,1fr)}}
+.ba figcaption{padding:12px 14px;font-size:13px;color:var(--muted);font-weight:300}
+.ba figcaption b{display:block;color:var(--blue);font-size:15px;margin-bottom:2px;font-family:var(--ff-d)}
+.note{margin-top:22px;text-align:center;font-size:12.5px;color:var(--muted);font-style:italic}
+@media(max-width:900px){.ba{grid-template-columns:repeat(2,1fr);gap:11px}.ba figcaption{padding:9px 11px;font-size:12px}}
 </style>
 <section class="sec" id="ket-qua"><div class="wrap">
-  <h2 class="sec-t">Kết quả khách hàng</h2>
-  <p class="sec-s">Hình ảnh thực tế tại trung tâm, chụp cùng điều kiện ánh sáng trước và sau liệu trình.</p>
+  <h2 class="st" data-i18n="res.t">Kết quả khách hàng</h2>
+  <p class="ss" data-i18n="res.s">Hình ảnh thực tế tại trung tâm, chụp cùng điều kiện ánh sáng trước và sau liệu trình.</p>
   <div class="ba">
-    <figure><img src="img/ba-4.jpg" alt="Kết quả trước và sau điều trị da mụn" loading="lazy" srcset="img/sm/ba-4.jpg 760w, img/ba-4.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b>Điều trị da mụn</b>Trước – sau liệu trình chuẩn y khoa</figcaption></figure>
-    <figure><img src="img/ba-3.jpg" alt="Kết quả trị mụn theo phác đồ cá nhân hóa" loading="lazy" srcset="img/sm/ba-3.jpg 760w, img/ba-3.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b>Phác đồ cá nhân hoá</b>Xử lý mụn theo từng loại da</figcaption></figure>
-    <figure><img src="img/ba-2.jpg" alt="Kết quả điều trị nám bằng IPRF" loading="lazy" srcset="img/sm/ba-2.jpg 760w, img/ba-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b>Điều trị nám IPRF</b>Kết hợp Laser – Mesotherapy</figcaption></figure>
-    <figure><img src="img/ba-1.jpg" alt="Kết quả cải thiện sắc tố da" loading="lazy" srcset="img/sm/ba-1.jpg 760w, img/ba-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b>Cải thiện sắc tố</b>Da sáng đều màu hơn</figcaption></figure>
+    <figure><img src="img/ba-4.jpg" alt="Trước và sau điều trị da mụn" loading="lazy" srcset="img/sm/ba-4.jpg 760w, img/ba-4.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r1.t">Điều trị da mụn</b><span data-i18n="r1.d">Trước – sau liệu trình chuẩn y khoa</span></figcaption></figure>
+    <figure><img src="img/ba-3.jpg" alt="Phác đồ cá nhân hoá" loading="lazy" srcset="img/sm/ba-3.jpg 760w, img/ba-3.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r2.t">Phác đồ cá nhân hoá</b><span data-i18n="r2.d">Xử lý mụn theo từng loại da</span></figcaption></figure>
+    <figure><img src="img/ba-2.jpg" alt="Điều trị nám IPRF" loading="lazy" srcset="img/sm/ba-2.jpg 760w, img/ba-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r3.t">Điều trị nám IPRF</b><span data-i18n="r3.d">Kết hợp Laser – Mesotherapy</span></figcaption></figure>
+    <figure><img src="img/ba-1.jpg" alt="Cải thiện sắc tố" loading="lazy" srcset="img/sm/ba-1.jpg 760w, img/ba-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r4.t">Cải thiện sắc tố</b><span data-i18n="r4.d">Da sáng đều màu hơn</span></figcaption></figure>
   </div>
-  <p class="note">* Kết quả có thể khác nhau tuỳ cơ địa, tình trạng da ban đầu và mức độ tuân thủ liệu trình.</p>
+  <p class="note" data-i18n="res.note">* Kết quả có thể khác nhau tuỳ cơ địa, tình trạng da ban đầu và mức độ tuân thủ liệu trình.</p>
 </div></section>
 
 <style>
+/* ---------- Tin tức ---------- */
 .news{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .news article{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .news img{aspect-ratio:16/10;object-fit:cover;width:100%}
 .news .nb{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.news h3{margin:0;font-size:15.5px;line-height:1.45;color:var(--teal-d)}
-.news p{margin:0;font-size:13.5px;color:var(--muted);flex:1}
-.news span{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.6px;text-transform:uppercase}
-@media(max-width:1000px){.news{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.news{grid-template-columns:1fr}}
+.news h3{margin:0;font-size:15.5px;line-height:1.45;color:var(--blue);font-weight:600}
+.news p{margin:0;font-size:13px;color:var(--muted);flex:1;font-weight:300}
+.news span{font-size:11px;color:var(--gold);font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+@media(max-width:1000px){.news{grid-template-columns:repeat(2,1fr);gap:12px}
+  .news h3{font-size:13.5px}
+  .news p{font-size:12px;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 </style>
-<section class="sec" id="tin-tuc" style="background:var(--teal-l)"><div class="wrap">
-  <h2 class="sec-t">Tin tức &amp; sự kiện</h2>
+<section class="sec" id="tin-tuc" style="background:var(--blue-50)"><div class="wrap">
+  <h2 class="st" data-i18n="news.t">Tin tức &amp; sự kiện</h2>
   <div class="news">
-    <article><img src="img/news-1.jpg" alt="Lễ ký kết hợp tác cùng bệnh viện Thượng Hải - Hàn Quốc" loading="lazy" srcset="img/sm/news-1.jpg 760w, img/news-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async">
-      <div class="nb"><span>Hợp tác</span><h3>Lễ ký kết hợp tác cùng bệnh viện Thượng Hải – Hàn Quốc</h3>
-        <p>Thiện Minh Center ký kết hợp tác chuyên môn, mở đường cho việc chuyển giao công nghệ và đào tạo đội ngũ.</p></div></article>
-    <article><img src="img/news-2.jpg" alt="Thiện Minh Center tại The Face Beauty Vietnam" loading="lazy" srcset="img/sm/news-2.jpg 760w, img/news-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async">
-      <div class="nb"><span>Vinh danh</span><h3>Thiện Minh Center tại The Face Beauty Vietnam</h3>
-        <p>Trung tâm góp mặt trong chương trình quy tụ các bác sĩ, chuyên gia và thương hiệu làm đẹp uy tín.</p></div></article>
-    <article><img src="img/news-3.jpg" alt="Giải thưởng thương hiệu làm đẹp" loading="lazy" srcset="img/sm/news-3.jpg 760w, img/news-3.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async">
-      <div class="nb"><span>Giải thưởng</span><h3>Nhận vinh danh Top thương hiệu làm đẹp xuất sắc</h3>
-        <p>Ghi nhận cho nỗ lực đầu tư công nghệ và chuẩn hoá quy trình điều trị tại Đà Nẵng.</p></div></article>
-    <article><img src="img/news-4.jpg" alt="Khách hàng tư vấn tại Thiện Minh Center" loading="lazy" srcset="img/sm/news-4.jpg 760w, img/news-4.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async">
-      <div class="nb"><span>Hoạt động</span><h3>Tư vấn 1:1 – lắng nghe trước khi điều trị</h3>
-        <p>Mỗi khách hàng đều có một buổi soi da và trao đổi riêng trước khi bắt đầu bất kỳ liệu trình nào.</p></div></article>
+    <article><img src="img/news-1.jpg" alt="Lễ ký kết hợp tác" loading="lazy" srcset="img/sm/news-1.jpg 760w, img/news-1.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async">
+      <div class="nb"><span data-i18n="n1.k">Hợp tác</span><h3 data-i18n="n1.t">Ký kết hợp tác cùng bệnh viện Thượng Hải – Hàn Quốc</h3><p data-i18n="n1.d">Mở đường cho chuyển giao công nghệ và đào tạo đội ngũ chuyên môn.</p></div></article>
+    <article><img src="img/news-2.jpg" alt="The Face Beauty Vietnam" loading="lazy" srcset="img/sm/news-2.jpg 760w, img/news-2.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async">
+      <div class="nb"><span data-i18n="n2.k">Vinh danh</span><h3 data-i18n="n2.t">Thiện Minh Center tại The Face Beauty Vietnam</h3><p data-i18n="n2.d">Góp mặt cùng các bác sĩ, chuyên gia và thương hiệu làm đẹp uy tín.</p></div></article>
+    <article><img src="img/news-3.jpg" alt="Giải thưởng thương hiệu" loading="lazy" srcset="img/sm/news-3.jpg 760w, img/news-3.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async">
+      <div class="nb"><span data-i18n="n3.k">Giải thưởng</span><h3 data-i18n="n3.t">Top thương hiệu làm đẹp xuất sắc 2026</h3><p data-i18n="n3.d">Ghi nhận nỗ lực đầu tư công nghệ và chuẩn hoá quy trình điều trị.</p></div></article>
+    <article><img src="img/news-4.jpg" alt="Tư vấn tại trung tâm" loading="lazy" srcset="img/sm/news-4.jpg 760w, img/news-4.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async">
+      <div class="nb"><span data-i18n="n4.k">Hoạt động</span><h3 data-i18n="n4.t">Tư vấn 1:1 – lắng nghe trước khi điều trị</h3><p data-i18n="n4.d">Mỗi khách hàng có một buổi soi da và trao đổi riêng trước khi bắt đầu.</p></div></article>
   </div>
 </div></section>
 
 <style>
-.book{background:linear-gradient(135deg,var(--teal),var(--teal-d));color:#fff}
-.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
-.book h2{margin:0 0 10px;font-size:clamp(24px,3.4vw,36px);font-weight:800;text-transform:uppercase}
-.book .sub{color:#c9e6ee;margin:0 0 20px}
-.book .info{display:grid;gap:12px;font-size:15px}
+/* ---------- Đặt lịch ---------- */
+.book{background:linear-gradient(140deg,var(--navy),var(--blue2));color:#fff}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.book h2{margin:0 0 10px;font-size:clamp(24px,3.3vw,36px);font-weight:600}
+.book .sub{color:#b9d2ea;margin:0 0 22px;font-weight:300}
+.book .info{display:grid;gap:12px;font-size:14.5px}
 .book .info div{display:flex;gap:11px;align-items:flex-start}
-.book .info b{color:var(--gold)}
-form{background:#fff;border-radius:var(--radius);padding:26px;color:var(--ink);display:grid;gap:13px;box-shadow:0 20px 44px rgba(0,0,0,.2)}
-form h3{margin:0;font-size:19px;color:var(--teal-d);text-transform:uppercase;font-weight:800}
-label{font-size:13px;font-weight:700;color:var(--muted);display:block;margin-bottom:5px}
-input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:15px;background:#fbfdfe}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-color:var(--teal)}
-form .btn{width:100%;padding:14px;font-size:14.5px}
-.ok{background:#e8f7ec;border:1px solid #b9e3c4;color:#1d6b33;border-radius:9px;padding:12px;font-size:14px;display:none}
-@media(max-width:900px){.book-grid{grid-template-columns:1fr;gap:28px}}
+.book .info b{color:var(--gold2);font-weight:600}
+form{background:#fff;border-radius:var(--r);padding:26px;color:var(--ink);display:grid;gap:12px;box-shadow:0 22px 48px rgba(0,0,0,.26)}
+form h3{margin:0;font-size:20px;color:var(--blue);font-weight:600}
+label{font-size:12.5px;font-weight:600;color:var(--muted);display:block;margin-bottom:5px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;font-family:var(--ff-b);font-size:15px;background:#fbfdff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue3);border-color:var(--blue3)}
+form .btn{width:100%;padding:14px;font-size:14px}
+.ok{background:#e8f6ec;border:1px solid #b6e2c2;color:#1c6b33;border-radius:10px;padding:12px;font-size:14px;display:none}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr;gap:26px}
+  input,select,textarea{font-size:16px}}
 </style>
-<section class="sec book" id="dat-lich"><div class="wrap">
-  <div class="book-grid">
-    <div>
-      <h2>Đặt lịch nhận tư vấn ngay</h2>
-      <p class="sub">Để lại thông tin, trung tâm sẽ gọi lại trong giờ làm việc để xếp lịch soi da và tư vấn miễn phí.</p>
-      <div class="info">
-        <div>📍<span><b>Địa chỉ:</b> 89 Lê Đình Lý, P. Vĩnh Trung, Q. Thanh Khê, TP. Đà Nẵng</span></div>
-        <div>☎<span><b>Hotline:</b> 0911 110 562 – 0345 645 793</span></div>
-        <div>✉<span><b>Email:</b> thammyhanquocgodiva@gmail.com</span></div>
-        <div>🕗<span><b>Giờ làm việc:</b> mở cửa tất cả các ngày trong tuần</span></div>
-        <div>💬<span><b>Fanpage:</b> <a href="https://www.facebook.com/Godivakoreadanang" style="text-decoration:underline">Thiện Minh Center Đà Nẵng</a></span></div>
-      </div>
+<section class="sec book" id="dat-lich"><div class="wrap"><div class="book-grid">
+  <div>
+    <h2 data-i18n="bk.t">Đặt lịch nhận tư vấn</h2>
+    <p class="sub" data-i18n="bk.s">Để lại thông tin, trung tâm sẽ gọi lại để xếp lịch soi da và tư vấn miễn phí.</p>
+    <div class="info">
+      <div>📍<span><b data-i18n="bk.addr">Địa chỉ:</b> 89 Lê Đình Lý, P. Vĩnh Trung, Q. Thanh Khê, TP. Đà Nẵng</span></div>
+      <div>☎<span><b data-i18n="bk.hot">Hotline:</b> 0911 110 562 – 0345 645 793</span></div>
+      <div>✉<span><b data-i18n="bk.mail">Email:</b> thammyhanquocgodiva@gmail.com</span></div>
+      <div>🕗<span><b data-i18n="bk.hours">Giờ làm việc:</b> <span data-i18n="bk.hoursv">mở cửa tất cả các ngày trong tuần</span></span></div>
+      <div>💬<span><b data-i18n="bk.fb">Fanpage:</b> <a href="https://www.facebook.com/Godivakoreadanang" style="text-decoration:underline">Thiện Minh Center Đà Nẵng</a></span></div>
     </div>
-    <form id="bookForm" novalidate>
-      <h3>Đăng ký tư vấn</h3>
-      <div class="ok" id="okMsg">Đã ghi nhận thông tin. Trung tâm sẽ liên hệ với bạn sớm nhất. Cần gấp, vui lòng gọi 0911 110 562.</div>
-      <div><label for="f-name">Họ và tên</label><input id="f-name" name="name" placeholder="Nguyễn Thị A" required></div>
-      <div><label for="f-phone">Số điện thoại</label><input id="f-phone" name="phone" inputmode="tel" placeholder="09xx xxx xxx" required></div>
-      <div><label for="f-sv">Dịch vụ cần tư vấn</label>
-        <select id="f-sv" name="service">
-          <option>Lấy nhân mụn chuẩn y khoa</option>
-          <option>Trị mụn tận gốc</option>
-          <option>Trị nám – Picosure</option>
-          <option>Laser cải thiện sẹo rỗ</option>
-          <option>Nâng cơ HIFU</option>
-          <option>Hydraskin Therapy</option>
-          <option>Xoá thâm – khử sạm</option>
-          <option>Tắm trắng</option>
-          <option>Dịch vụ khác</option>
-        </select></div>
-      <div><label for="f-time">Thời gian mong muốn</label><input id="f-time" name="time" placeholder="VD: chiều thứ 7, 15h"></div>
-      <div><label for="f-note">Tình trạng da / ghi chú</label><textarea id="f-note" name="note" rows="2" placeholder="Mô tả ngắn tình trạng da của bạn"></textarea></div>
-      <button class="btn btn-p" type="submit">Gửi đăng ký</button>
-    </form>
   </div>
-</div></section>
+  <form id="bookForm" novalidate>
+    <h3 data-i18n="bk.ft">Đăng ký tư vấn</h3>
+    <div class="ok" id="okMsg" data-i18n="bk.ok">Đã ghi nhận thông tin. Trung tâm sẽ liên hệ với bạn sớm nhất.</div>
+    <div><label for="f-name" data-i18n="f.name">Họ và tên</label><input id="f-name" name="name" required></div>
+    <div><label for="f-phone" data-i18n="f.phone">Số điện thoại</label><input id="f-phone" name="phone" inputmode="tel" required></div>
+    <div><label for="f-sv" data-i18n="f.sv">Dịch vụ cần tư vấn</label>
+      <select id="f-sv" name="service">
+        <option data-i18n="sv1.t">Lấy nhân mụn chuẩn y khoa</option>
+        <option data-i18n="sv2.t">Trị mụn tận gốc</option>
+        <option data-i18n="sv3.t">Trị nám – Picosure</option>
+        <option data-i18n="sv4.t">Laser cải thiện sẹo rỗ</option>
+        <option data-i18n="sv5.t">Nâng cơ HIFU</option>
+        <option data-i18n="sv6.t">HydraSkin Therapy</option>
+        <option data-i18n="sv7.t">Xoá thâm – khử sạm</option>
+        <option data-i18n="sv8.t">Tắm trắng 2–3 tone</option>
+        <option data-i18n="f.other">Dịch vụ khác</option>
+      </select></div>
+    <div><label for="f-time" data-i18n="f.time">Thời gian mong muốn</label><input id="f-time" name="time"></div>
+    <div><label for="f-note" data-i18n="f.note">Tình trạng da / ghi chú</label><textarea id="f-note" name="note" rows="2"></textarea></div>
+    <button class="btn btn-g" type="submit" data-i18n="f.submit">Gửi đăng ký</button>
+  </form>
+</div></div></section>
 
 <style>
-footer{background:#062b35;color:#b9d8e1;font-size:14.5px}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;padding:52px 0 34px}
-footer h4{color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:1px;margin:0 0 14px}
+footer{background:#061B3B;color:#a8c3dd;font-size:14.5px;font-weight:300}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;padding:54px 0 34px}
+footer h4{color:#fff;font-size:14px;text-transform:uppercase;letter-spacing:1.8px;margin:0 0 14px;font-family:var(--ff-b);font-weight:600}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
-footer a:hover{color:var(--gold)}
+footer a:hover{color:var(--gold2)}
 .f-brand{display:flex;gap:13px;align-items:center;margin-bottom:14px}
-.f-brand img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:10px;padding:4px}
-.f-brand b{color:#fff;font-size:18px;letter-spacing:.5px}
-.f-bot{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;text-align:center;font-size:13px;color:#7fa7b4}
-.float{position:fixed;right:16px;bottom:18px;display:grid;gap:10px;z-index:60}
-.float a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
-.float .call{background:#19a34a;font-size:24px}
-.float .zalo{background:#0068ff}
-.float .top{background:var(--teal-d);font-size:20px}
-@media(max-width:860px){.f-grid{grid-template-columns:1fr;gap:26px}}
+.f-brand img{width:210px;height:auto;object-fit:contain;background:#fff;border-radius:10px;padding:9px 12px}
+.f-brand b{color:#fff;font-size:19px;font-family:var(--ff-d);letter-spacing:.6px}
+.f-bot{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;text-align:center;font-size:12.5px;color:#7596b8}
+@media(max-width:860px){.f-grid{grid-template-columns:1fr;gap:24px;padding:34px 0 24px}}
 </style>
 <footer>
   <div class="wrap f-grid">
     <div>
-      <div class="f-brand"><img src="img/logo.jpg" alt="Logo Thiện Minh Center" srcset="img/sm/logo.jpg 760w, img/logo.jpg 1400w" sizes="64px" decoding="async"><b>THIỆN MINH CENTER</b></div>
-      <p style="margin:0 0 10px">Hệ thống thẩm mỹ công nghệ cao – chuyên sâu điều trị da và nâng cơ trẻ hoá tại Đà Nẵng.</p>
+      <div class="f-brand"><img src="img/logo-wide.jpg" alt="Logo Thiện Minh Center" srcset="img/sm/logo-wide.jpg 420w, img/logo-wide.jpg 700w" sizes="(max-width:860px) 160px, 240px" decoding="async"></div>
+      <p style="margin:0 0 10px" data-i18n="ft.desc">Hệ thống thẩm mỹ công nghệ cao – chuyên sâu điều trị da và nâng cơ trẻ hoá tại Đà Nẵng.</p>
       <p style="margin:0">📍 89 Lê Đình Lý, Q. Thanh Khê, TP. Đà Nẵng<br>☎ 0911 110 562 – 0345 645 793<br>✉ thammyhanquocgodiva@gmail.com</p>
     </div>
-    <div><h4>Dịch vụ</h4><ul>
-      <li><a href="#dich-vu">Lấy nhân mụn chuẩn y khoa</a></li>
-      <li><a href="#dich-vu">Trị mụn – trị nám</a></li>
-      <li><a href="#dich-vu">Laser sẹo rỗ</a></li>
-      <li><a href="#dich-vu">Nâng cơ HIFU</a></li>
-      <li><a href="#dich-vu">Xoá thâm – tắm trắng</a></li>
+    <div><h4 data-i18n="nav.services">Dịch vụ</h4><ul>
+      <li><a href="#dich-vu" data-i18n="sv1.t">Lấy nhân mụn chuẩn y khoa</a></li>
+      <li><a href="#dich-vu" data-i18n="sv2.t">Trị mụn tận gốc</a></li>
+      <li><a href="#dich-vu" data-i18n="sv3.t">Trị nám – Picosure</a></li>
+      <li><a href="#dich-vu" data-i18n="sv5.t">Nâng cơ HIFU</a></li>
+      <li><a href="#dich-vu" data-i18n="sv8.t">Tắm trắng 2–3 tone</a></li>
     </ul></div>
-    <div><h4>Liên kết</h4><ul>
-      <li><a href="#gioi-thieu">Giới thiệu</a></li>
-      <li><a href="#co-so">Cơ sở vật chất</a></li>
-      <li><a href="#ket-qua">Kết quả khách hàng</a></li>
-      <li><a href="#tin-tuc">Tin tức &amp; sự kiện</a></li>
-      <li><a href="#dat-lich">Đặt lịch tư vấn</a></li>
+    <div><h4 data-i18n="ft.links">Liên kết</h4><ul>
+      <li><a href="#gioi-thieu" data-i18n="nav.about">Giới thiệu</a></li>
+      <li><a href="#chuyen-khoa" data-i18n="nav.specialty">Chuyên khoa</a></li>
+      <li><a href="#quy-trinh" data-i18n="nav.process">Quy trình</a></li>
+      <li><a href="#co-so" data-i18n="nav.facility">Cơ sở vật chất</a></li>
+      <li><a href="#dat-lich" data-i18n="nav.contact">Liên hệ</a></li>
     </ul></div>
   </div>
-  <div class="f-bot">© 2026 Thiện Minh Center. Mọi thông tin trên website chỉ mang tính tham khảo, không thay thế chẩn đoán của bác sĩ.</div>
+  <div class="f-bot" data-i18n="ft.bot">© 2026 Thiện Minh Center. Thông tin trên website chỉ mang tính tham khảo, không thay thế chẩn đoán của bác sĩ.</div>
 </footer>
 
-<div class="float">
-  <a class="call" href="tel:0911110562" title="Gọi 0911 110 562" aria-label="Gọi hotline">☎</a>
-  <a class="zalo" href="https://zalo.me/0911110562" title="Chat Zalo" aria-label="Chat Zalo">Zalo</a>
-  <a class="top" href="#top" title="Lên đầu trang" aria-label="Lên đầu trang">↑</a>
+<style>
+/* ---------- Rail nổi bên phải (desktop) + thanh dưới (mobile) ---------- */
+.rail{position:fixed;right:14px;top:50%;transform:translateY(-50%);display:grid;gap:9px;z-index:65}
+.rail a{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:19px;
+  background:linear-gradient(135deg,var(--blue3),var(--blue));box-shadow:0 8px 20px rgba(7,34,74,.3)}
+.rail a.z{background:#0068ff;font-size:12px;font-weight:700}
+.rail a.g{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3b2d06}
+.mbar{display:none}
+@media(max-width:860px){
+  .rail{display:none}
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;z-index:70;
+    background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(7,34,74,.16);
+    padding-bottom:env(safe-area-inset-bottom,0px)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 4px;
+    font-size:11.5px;font-weight:600;color:var(--blue);min-height:58px;border-right:1px solid var(--line)}
+  .mbar a:last-child{border-right:0;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3b2d06}
+  .mbar em{font-style:normal;font-size:17px;line-height:1}
+}
+</style>
+<div class="rail">
+  <a href="tel:0911110562" aria-label="Hotline">☎</a>
+  <a class="z" href="https://zalo.me/0911110562" aria-label="Zalo">Zalo</a>
+  <a class="g" href="#dat-lich" aria-label="Đặt lịch">📅</a>
+  <a href="#top" aria-label="Lên đầu trang">↑</a>
+</div>
+<div class="mbar">
+  <a href="tel:0911110562"><em>☎</em><span data-i18n="m.call">Gọi ngay</span></a>
+  <a href="https://zalo.me/0911110562"><em>💬</em>Zalo</a>
+  <a href="#dat-lich"><em>📅</em><span data-i18n="m.book">Đặt lịch</span></a>
 </div>
 
 <style>
-/* Thanh hành động cố định cho điện thoại */
-.mbar{display:none}
-@media(max-width:760px){
-  .float{display:none}
-  body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
-  .mbar{display:grid;grid-template-columns:1fr 1fr 1.2fr;position:fixed;left:0;right:0;bottom:0;z-index:70;
-    background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(0,0,0,.12);
-    padding-bottom:env(safe-area-inset-bottom,0px)}
-  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-    padding:9px 4px;font-size:11.5px;font-weight:700;color:var(--teal-d);min-height:58px;
-    border-right:1px solid var(--line);letter-spacing:.2px}
-  .mbar a:last-child{border-right:0;background:linear-gradient(135deg,var(--teal),var(--teal-d));color:#fff}
-  .mbar em{font-style:normal;font-size:17px;line-height:1}
-}
-
-/* ================= TỐI ƯU ĐIỆN THOẠI ================= */
-@media(max-width:760px){
-  body{font-size:15.5px}
-  .wrap{padding:0 14px}
-  .sec{padding:40px 0}
-  .sec-t{font-size:22px;letter-spacing:.2px}
-  .sec-t::after{margin-top:11px;width:56px}
-  .sec-s{font-size:14px;margin-bottom:24px}
-
-  .topbar{font-size:11.5px}
-  .topbar .wrap{gap:3px 14px;padding:7px 14px}
-  .topbar span:first-child{display:none}
-
-  .head .wrap{padding:10px 14px;gap:10px}
-  .brand img{width:44px;height:44px}
-  .brand .n{font-size:15.5px;letter-spacing:.2px}
-  .brand .t{font-size:8.5px;letter-spacing:1.2px}
-  .head-cta .btn{padding:9px 14px;font-size:11.5px}
-
-  /* Menu: 1 dòng cuộn ngang thay vì xuống 3 hàng */
-  nav ul{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  nav ul::-webkit-scrollbar{display:none}
-  nav li{flex:0 0 auto}
-  nav a{padding:12px 14px;font-size:12px;white-space:nowrap}
-
-  .hero-slide img{height:430px}
-  .hero-cap{padding:16px 16px 50px}
-  .hero-cap .k{font-size:10px;letter-spacing:3px;margin-bottom:8px}
-  .hero-cap h1{font-size:27px;line-height:1.25}
-  .hero-cap p{font-size:14px;margin-bottom:18px}
-  .hero-btns .btn{padding:11px 20px;font-size:12.5px}
-  .hero-nav button{width:28px}
-  .hero-nav button[aria-current="true"]{width:40px}
-
-  .promo div{padding:14px 12px}
-  .promo b{font-size:17px}
-  .promo span{font-size:12.5px}
-
-  .about-grid{gap:24px}
-  .about-grid img{max-height:340px;object-fit:cover;object-position:center 35%}
-  .about h2{font-size:22px}
-  .stats{gap:10px;margin-top:20px}
-  .stat{padding:13px 8px}
-  .stat b{font-size:20px}
-  .stat span{font-size:11.5px}
-
-  /* Dịch vụ: giữ 2 cột cho đỡ dài trang */
-  .sv-grid{grid-template-columns:1fr 1fr;gap:12px}
-  .sv-body{padding:12px 11px 14px;gap:7px}
-  .sv-body h3{font-size:13.5px;line-height:1.35}
-  .sv-body p{font-size:12.5px;line-height:1.5}
-  .sv-price{font-size:10.5px;padding:4px 9px;top:8px;left:8px}
-  .sv-act{flex-direction:column;gap:6px}
-  .sv-act a{width:100%;text-align:center;font-size:11.5px;padding:9px 8px}
-
-  .why-grid{gap:22px}
-  .why-list{gap:11px}
-  .why-item{padding:13px;gap:11px}
-  .why-item i{flex:0 0 32px;height:32px;font-size:14px}
-  .why-item h4{font-size:14.5px}
-  .why-item p{font-size:13px}
-
-  .gal{gap:9px}
-  .gal figcaption{font-size:10.5px;padding:16px 8px 7px;letter-spacing:.2px}
-
-  .ba{gap:11px}
-  .ba figcaption{padding:9px 11px;font-size:12px}
-  .ba figcaption b{font-size:13.5px}
-  .note{font-size:12px;margin-top:16px}
-
-  /* Tin tức: 2 cột, cắt mô tả 2 dòng */
-  .news{grid-template-columns:1fr 1fr;gap:12px}
-  .news .nb{padding:11px 12px 14px;gap:6px}
-  .news h3{font-size:13.5px;line-height:1.4}
-  .news span{font-size:10.5px}
-  .news p{font-size:12px;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-
-  .book h2{font-size:23px}
-  .book .info{font-size:14px;gap:10px}
-  form{padding:18px 16px;gap:11px}
-  form h3{font-size:17px}
-  /* 16px để iOS không tự phóng to khi bấm vào ô nhập */
-  input,select,textarea{font-size:16px;padding:12px}
-  form .btn{padding:14px}
-
-  footer{font-size:13.5px}
-  .f-grid{padding:34px 0 24px;gap:24px}
-  .f-bot{font-size:12px;padding:14px 0}
-}
-
-@media(max-width:380px){
-  .sv-body h3{font-size:12.5px}
-  .hero-cap h1{font-size:24px}
-  .brand .t{display:none}
-}
+/* ---------- Popup khi lướt ---------- */
+#pop{position:fixed;inset:0;z-index:200;background:rgba(6,22,48,.72);display:none;align-items:center;justify-content:center;padding:18px}
+#pop.show{display:flex}
+.pop-box{background:#fff;border-radius:20px;max-width:430px;width:100%;overflow:hidden;position:relative;
+  box-shadow:0 28px 70px rgba(0,0,0,.45);max-height:94vh;overflow-y:auto}
+.pop-x{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;border:0;cursor:pointer;
+  background:rgba(255,255,255,.9);color:var(--blue);font-size:17px;z-index:3;line-height:1}
+.pop-hd{position:relative;background:linear-gradient(140deg,var(--navy),var(--blue2));padding:22px 24px 20px;color:#fff;text-align:center}
+.pop-hd img{width:190px;height:auto;object-fit:contain;background:#fff;border-radius:10px;padding:8px 11px;margin:0 auto 12px}
+.pop-hd h3{margin:0 0 6px;font-size:21px;color:var(--gold2);font-weight:600}
+.pop-hd p{margin:0;font-size:13px;color:#cfe0f2;font-weight:300}
+.pop-bd{padding:20px 24px 24px;display:grid;gap:11px}
+.pop-bd input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-family:var(--ff-b);font-size:16px;background:#fbfdff}
+.pop-bd .btn{width:100%;padding:13px}
+.pop-ok{display:none;background:#e8f6ec;border:1px solid #b6e2c2;color:#1c6b33;border-radius:10px;padding:11px;font-size:13.5px}
+.pop-gift{display:grid;gap:7px;background:var(--blue-50);border:1px dashed var(--gold);border-radius:12px;padding:12px 14px;font-size:13px}
+.pop-gift b{color:var(--blue2)}
 </style>
-
-<div class="mbar">
-  <a href="tel:0911110562"><em>☎</em>Gọi ngay</a>
-  <a href="https://zalo.me/0911110562"><em>💬</em>Zalo</a>
-  <a href="#dat-lich"><em>📅</em>Đặt lịch tư vấn</a>
+<div id="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle">
+  <div class="pop-box">
+    <button class="pop-x" id="popX" aria-label="Đóng">✕</button>
+    <div class="pop-hd">
+      <img src="img/logo-wide.jpg" alt="Thiện Minh Center" srcset="img/sm/logo-wide.jpg 420w, img/logo-wide.jpg 700w" sizes="(max-width:860px) 160px, 240px" decoding="async">
+      <h3 id="popTitle" data-i18n="pop.t">Ưu đãi tháng này</h3>
+      <p data-i18n="pop.s">Để lại số điện thoại, trung tâm gọi lại tư vấn miễn phí và giữ suất ưu đãi cho bạn.</p>
+    </div>
+    <div class="pop-bd">
+      <div class="pop-gift">
+        <div><b data-i18n="promo1.b">Trị mụn chỉ 199K</b> — <span data-i18n="promo1.s">tặng free 1 buổi triệt lông nách</span></div>
+        <div><b data-i18n="promo2.b">HydraSkin 14 bước 299K</b> — <span data-i18n="promo2.s">tặng massage cổ vai gáy &amp; gội đầu dưỡng sinh</span></div>
+      </div>
+      <div class="pop-ok" id="popOk" data-i18n="pop.ok">Đã ghi nhận. Trung tâm sẽ liên hệ sớm nhất.</div>
+      <form id="popForm" novalidate>
+        <div style="display:grid;gap:11px">
+          <input id="p-phone" name="phone" inputmode="tel" data-i18n-ph="pop.phone" placeholder="Nhập số điện thoại" required>
+          <input id="p-name" name="name" data-i18n-ph="pop.name" placeholder="Nhập họ và tên">
+          <button class="btn btn-g" type="submit" data-i18n="pop.btn">Xác nhận</button>
+        </div>
+      </form>
+    </div>
+  </div>
 </div>
 
 <script>
-// Hero slider
+/* ===================== Từ điển 4 ngôn ngữ ===================== */
+var I18N = {
+vi:{},
+en:{
+"top.consult":"Consultation & booking","brand.tag":"High-tech aesthetic center",
+"nav.home":"Home","nav.about":"About","nav.specialty":"Specialties","nav.services":"Services","nav.process":"Process","nav.facility":"Facility","nav.results":"Results","nav.news":"News","nav.contact":"Contact",
+"hero1.k":"Thiện Minh Center","hero1.h":"Beauty reborn through high-tech aesthetics","hero1.p":"Lifting and rejuvenation, skin restructuring, advanced dermatology. A protocol built for your skin alone.",
+"hero2.k":"Experience","hero2.h":"Free skin analysis and 1:1 consultation","hero2.p":"We listen first, tailor the course, and never sell what you do not need.",
+"hero3.k":"Medical standard","hero3.h":"Sterile treatment rooms, highly trained technicians","hero3.p":"Acne, melasma, atrophic scars and lifting, done by protocol and tracked session by session.",
+"hero.btn1":"Book a consultation","hero.btn2":"View services",
+"trust1":"Trained doctors and technicians","trust2":"A protocol for every skin type","trust3":"Imported high-tech equipment","trust4":"Sterile, medical-grade process","trust5":"Aftercare and follow-up",
+"about.k":"About us","about.h":"Thiện Minh Center",
+"about.p1":"A high-tech aesthetic centre at 89 Le Dinh Ly, Thanh Khe District, Da Nang, raising beauty standards with advanced technology, attentive service and results beyond expectation.",
+"about.p2":"Every client receives a skin analysis, a 1:1 consultation and a protocol of their own. No single course is applied to every skin. Equipment is imported, procedures follow medical standards, and progress is tracked each session.",
+"about.p3":"The centre has signed a professional partnership with Korean and Shanghai medical partners, and was honoured among the Top Outstanding Beauty Brands 2026 at The Face Beauty Vietnam.",
+"stat1":"Fanpage followers","stat2":"Analysis & consultation","stat3":"Personalised protocol","stat4":"Top beauty brand",
+"spec.t":"Specialties","spec.s":"Three main treatment groups, each with its own room and equipment.","spec.btn":"See details",
+"spec1.t":"Skin care","spec1.m":"Performed in the skin care room","spec1.a":"14-step HydraSkin Therapy","spec1.b":"Medical-standard acne extraction","spec1.c":"Brightening body treatment",
+"spec2.t":"Dermatology – High technology","spec2.m":"Performed in the treatment room","spec2.a":"Picosure laser for melasma","spec2.b":"Laser for atrophic scars","spec2.c":"IPRF for melasma",
+"spec3.t":"Lifting – Rejuvenation","spec3.m":"Performed in the therapy room","spec3.a":"HIFU Focus Dual lifting","spec3.b":"Double chin contouring","spec3.c":"Non-invasive rejuvenation",
+"sv.t":"Featured services","sv.s":"Listed prices follow the current programme. Call the hotline for an exact quote based on your skin.",
+"sv1.t":"Medical-standard acne extraction","sv1.d":"A 15-step process: cleansing, steaming, extraction, disinfection, iontophoresis and biological light.",
+"sv2.t":"Complete acne treatment","sv2.d":"A science-based protocol with European dermocosmetics and antibacterial light therapy to calm the skin.",
+"sv3.t":"Melasma – Picosure","sv3.d":"Ultra-short pulses break down pigment at the right skin layer with minimal damage to healthy tissue.",
+"sv4.t":"Laser for atrophic scars","sv4.d":"Stimulates collagen renewal and fills scar bases by severity, with before-and-after assessment.",
+"sv5.t":"HIFU lifting","sv5.d":"Focus Dual ultrasound reaches the SMAS layer, redefining the jawline without surgery.",
+"sv6.t":"HydraSkin Therapy","sv6.d":"A full 14 steps: skin analysis, multi-layer H2O cleansing, lifting massage, oxygen spray and gold collagen mask.",
+"sv7.t":"Dark spot & pigmentation","sv7.d":"Treats acne marks and darkening on underarms, bikini line and elbows for an even skin tone.",
+"sv8.t":"Skin brightening 2–3 tones","sv8.d":"Visible from the first session, with no peeling and no sun sensitivity. Suitable for sensitive skin.",
+"btn.call":"Call us","btn.more":"Learn more",
+"proc.t":"Standardised process","proc.s":"Six steps applied to every client, never skipped even for the smallest service.",
+"p1.t":"Receiving and understanding needs","p1.d":"We note your goals, current condition, allergy history and anything that needs special care.",
+"p2.t":"Skin analysis and assessment","p2.d":"High-technology analysis reveals the deeper layers instead of judging by eye.",
+"p3.t":"Advising a suitable protocol","p3.d":"We propose the course, number of sessions, duration and expected outcome, with clear pricing.",
+"p4.t":"Safety screening before treatment","p4.d":"For treatments requiring deeper expertise, risk factors are screened beforehand.",
+"p5.t":"Treatment by standard procedure","p5.d":"Carried out in sterile conditions with disinfected tools, step by step in the correct order.",
+"p6.t":"Aftercare guidance and follow-up","p6.d":"Home care instructions, a follow-up appointment and progress recorded each session.",
+"fac.t":"Our facility","fac.s":"Designed as a retreat: a spacious lounge, separate treatment rooms and divided walkways.",
+"g1":"Lounge","g2":"Reception area","g3":"Front desk","g4":"Treatment room","g5":"Recovery room","g6":"Skin care room","g7":"Couple therapy room","g8":"Consultation room","g9":"VIP room","g10":"Lounge & rest area","g11":"Corridor","g12":"Private space",
+"res.t":"Client results","res.s":"Real photographs taken at the centre under the same lighting before and after treatment.",
+"r1.t":"Acne treatment","r1.d":"Before and after a medical-standard course","r2.t":"Personalised protocol","r2.d":"Acne handled by skin type","r3.t":"IPRF for melasma","r3.d":"Combined with laser and mesotherapy","r4.t":"Pigmentation improved","r4.d":"Brighter, more even skin tone",
+"res.note":"* Results vary with individual constitution, initial skin condition and adherence to the course.",
+"news.t":"News & events",
+"n1.k":"Partnership","n1.t":"Partnership signed with Shanghai – Korea hospital","n1.d":"Opening the way for technology transfer and professional training.",
+"n2.k":"Recognition","n2.t":"Thiện Minh Center at The Face Beauty Vietnam","n2.d":"Alongside respected doctors, specialists and beauty brands.",
+"n3.k":"Award","n3.t":"Top Outstanding Beauty Brand 2026","n3.d":"Recognising investment in technology and standardised treatment procedures.",
+"n4.k":"Activity","n4.t":"1:1 consultation, listening before treating","n4.d":"Every client gets a skin analysis and a private discussion before starting.",
+"bk.t":"Book a consultation","bk.s":"Leave your details and we will call back to arrange a free skin analysis and consultation.",
+"bk.addr":"Address:","bk.hot":"Hotline:","bk.mail":"Email:","bk.hours":"Opening hours:","bk.hoursv":"open every day of the week","bk.fb":"Fanpage:",
+"bk.ft":"Consultation request","bk.ok":"Thank you. We will contact you shortly.",
+"f.name":"Full name","f.phone":"Phone number","f.sv":"Service of interest","f.time":"Preferred time","f.note":"Skin condition / notes","f.other":"Other service","f.submit":"Send request",
+"ft.desc":"A high-tech aesthetic centre in Da Nang, specialising in skin treatment and non-surgical lifting.","ft.links":"Links",
+"ft.bot":"© 2026 Thiện Minh Center. Information on this website is for reference only and does not replace a doctor's diagnosis.",
+"m.call":"Call now","m.book":"Booking",
+"pop.t":"This month's offer","pop.s":"Leave your number and we will call back with free advice and hold your slot.",
+"pop.phone":"Enter your phone number","pop.name":"Enter your full name","pop.btn":"Confirm","pop.ok":"Received. We will contact you shortly.",
+"promo1.b":"Acne treatment 199K","promo1.s":"free underarm hair removal session",
+"promo2.b":"14-step HydraSkin 299K","promo2.s":"free neck-shoulder massage and herbal hair spa"
+},
+zh:{
+"top.consult":"咨询与预约","brand.tag":"高科技医学美容中心",
+"nav.home":"首页","nav.about":"关于我们","nav.specialty":"专科","nav.services":"服务项目","nav.process":"服务流程","nav.facility":"环境设施","nav.results":"效果对比","nav.news":"新闻","nav.contact":"联系我们",
+"hero1.k":"Thiện Minh Center","hero1.h":"以高科技医美 重塑你的美丽","hero1.p":"提拉年轻化、肌底重建、专业皮肤治疗。为每一种肌肤量身定制方案。",
+"hero2.k":"体验","hero2.h":"免费肌肤检测与一对一咨询","hero2.p":"先倾听需求，再定制疗程，绝不推销你不需要的项目。",
+"hero3.k":"医疗标准","hero3.h":"无菌治疗室 高水准技术团队","hero3.p":"痘痘、黄褐斑、凹陷性疤痕与提拉年轻化，按方案执行并逐次跟踪。",
+"hero.btn1":"预约咨询","hero.btn2":"查看服务",
+"trust1":"受过系统培训的医师与技师","trust2":"一人一方案","trust3":"进口高端设备","trust4":"医疗级无菌流程","trust5":"疗程后跟踪护理",
+"about.k":"关于我们","about.h":"Thiện Minh Center",
+"about.p1":"位于岘港市清溪郡黎廷李街89号的高科技医学美容中心，以先进技术、用心服务和超越期待的效果提升你的美丽。",
+"about.p2":"每位顾客都会先做肌肤检测和一对一咨询，并获得专属方案，绝不对所有肌肤套用同一疗程。设备全部进口，流程遵循医疗标准，每次疗程都记录进展。",
+"about.p3":"中心已与韩国及上海医疗机构签署专业合作，并在 The Face Beauty Vietnam 荣获 2026 年度优秀美容品牌。",
+"stat1":"粉专关注者","stat2":"检测与咨询","stat3":"专属定制方案","stat4":"年度优秀美容品牌",
+"spec.t":"专科","spec.s":"中心三大治疗板块，各设独立诊室与专属设备。","spec.btn":"查看详情",
+"spec1.t":"皮肤护理","spec1.m":"于护肤室进行","spec1.a":"14步 HydraSkin 疗程","spec1.b":"医疗标准清痘","spec1.c":"身体美白提亮",
+"spec2.t":"皮肤科 — 高科技","spec2.m":"于治疗室进行","spec2.a":"Picosure 激光祛斑","spec2.b":"激光改善凹陷性疤痕","spec2.c":"IPRF 治疗黄褐斑",
+"spec3.t":"提拉 — 年轻化","spec3.m":"于理疗室进行","spec3.a":"HIFU Focus Dual 提拉","spec3.b":"双下巴塑形","spec3.c":"非侵入式年轻化",
+"sv.t":"热门项目","sv.s":"标示价格按当期活动执行。请致电热线，根据你的肌肤状况获取准确报价。",
+"sv1.t":"医疗标准清痘","sv1.d":"15步流程：清洁、蒸面、清理痘根、消毒、导入与生物光照射。",
+"sv2.t":"根源祛痘疗程","sv2.d":"采用欧洲药妆的科学方案，配合抗菌光照舒缓肌肤。",
+"sv3.t":"黄褐斑 — Picosure","sv3.d":"超短脉冲精准击碎色素，作用于正确肌层，减少对健康组织的损伤。",
+"sv4.t":"激光改善凹陷性疤痕","sv4.d":"刺激胶原再生，按程度填平疤底，并做前后效果评估。",
+"sv5.t":"HIFU 提拉","sv5.d":"Focus Dual 聚焦超声直达 SMAS 筋膜层，重塑下颌线，无需动刀。",
+"sv6.t":"HydraSkin 疗程","sv6.d":"完整14步：肌肤检测、H2O多层深层清洁、提拉按摩、喷氧与黄金胶原面膜。",
+"sv7.t":"祛暗沉 — 淡化色素","sv7.d":"改善痘印及腋下、比基尼线、手肘的暗沉，还原均匀肤色。",
+"sv8.t":"美白提亮 2–3 度","sv8.d":"首次疗程即见效，不脱皮、不易晒黑，敏感肌同样适用。",
+"btn.call":"致电咨询","btn.more":"了解更多",
+"proc.t":"标准化流程","proc.s":"六个步骤适用于每一位顾客，即便最小的项目也不省略。",
+"p1.t":"接待与了解需求","p1.d":"记录你的期望、当前状况、过敏史以及需要特别注意的事项。",
+"p2.t":"肌肤检测与评估","p2.d":"以高科技仪器检测深层肌肤，而非仅凭肉眼判断。",
+"p3.t":"制定合适方案","p3.d":"提出疗程内容、次数、时长与预期效果，报价清晰透明。",
+"p4.t":"治疗前安全筛查","p4.d":"对需要较高专业度的项目，事先筛查风险因素。",
+"p5.t":"按标准流程施作","p5.d":"在无菌环境中使用已消毒器械，按正确顺序逐步完成。",
+"p6.t":"护理指导与跟踪","p6.d":"提供居家护理建议，安排复诊，并记录每次疗程的进展。",
+"fac.t":"环境设施","fac.s":"以度假感设计：宽敞大厅、独立治疗室、分流通道。",
+"g1":"休息大厅","g2":"接待区","g3":"前台","g4":"治疗室","g5":"休养室","g6":"护肤室","g7":"双人理疗室","g8":"咨询室","g9":"VIP 室","g10":"休闲区","g11":"走廊","g12":"私密空间",
+"res.t":"顾客效果","res.s":"中心实拍，疗程前后在相同光线条件下拍摄。",
+"r1.t":"痘肌治疗","r1.d":"医疗标准疗程前后对比","r2.t":"专属定制方案","r2.d":"按肤质分型处理痘痘","r3.t":"IPRF 治疗黄褐斑","r3.d":"结合激光与中胚层疗法","r4.t":"色素改善","r4.d":"肤色更明亮均匀",
+"res.note":"* 效果因个人体质、初始肌肤状况及疗程配合度而异。",
+"news.t":"新闻与活动",
+"n1.k":"合作","n1.t":"与上海—韩国医院签署合作","n1.d":"为技术转移与团队专业培训铺路。",
+"n2.k":"荣誉","n2.t":"Thiện Minh Center 亮相 The Face Beauty Vietnam","n2.d":"与知名医师、专家及美容品牌同台。",
+"n3.k":"奖项","n3.t":"2026 年度优秀美容品牌","n3.d":"肯定中心在技术投入与流程标准化上的努力。",
+"n4.k":"动态","n4.t":"一对一咨询，先倾听再治疗","n4.d":"每位顾客在开始前都有一次肌肤检测与专属沟通。",
+"bk.t":"预约咨询","bk.s":"留下你的信息，中心将回电安排免费肌肤检测与咨询。",
+"bk.addr":"地址：","bk.hot":"热线：","bk.mail":"邮箱：","bk.hours":"营业时间：","bk.hoursv":"全年无休，每日开放","bk.fb":"粉丝专页：",
+"bk.ft":"预约咨询","bk.ok":"已收到你的信息，我们会尽快与你联系。",
+"f.name":"姓名","f.phone":"电话号码","f.sv":"想咨询的项目","f.time":"期望时间","f.note":"肌肤状况 / 备注","f.other":"其他项目","f.submit":"提交预约",
+"ft.desc":"岘港的高科技医学美容中心，专注皮肤治疗与非手术提拉年轻化。","ft.links":"快速链接",
+"ft.bot":"© 2026 Thiện Minh Center。本网站信息仅供参考，不能替代医师诊断。",
+"m.call":"立即致电","m.book":"预约",
+"pop.t":"本月优惠","pop.s":"留下电话号码，我们将回电免费咨询并为你保留优惠名额。",
+"pop.phone":"请输入电话号码","pop.name":"请输入姓名","pop.btn":"确认","pop.ok":"已收到，我们会尽快联系你。",
+"promo1.b":"祛痘疗程 199K","promo1.s":"赠送一次腋下脱毛",
+"promo2.b":"14步 HydraSkin 299K","promo2.s":"赠送颈肩按摩与养生洗头"
+},
+ko:{
+"top.consult":"상담 및 예약","brand.tag":"하이테크 에스테틱 센터",
+"nav.home":"홈","nav.about":"소개","nav.specialty":"전문 분야","nav.services":"시술","nav.process":"진행 과정","nav.facility":"시설","nav.results":"시술 전후","nav.news":"소식","nav.contact":"문의",
+"hero1.k":"Thiện Minh Center","hero1.h":"하이테크 에스테틱으로 다시 피어나는 아름다움","hero1.p":"리프팅과 안티에이징, 피부 재구성, 전문 피부 관리. 피부마다 다른 맞춤 프로그램을 설계합니다.",
+"hero2.k":"경험","hero2.h":"무료 피부 분석과 1:1 상담","hero2.p":"먼저 듣고 맞춤으로 설계하며, 필요하지 않은 시술은 권하지 않습니다.",
+"hero3.k":"의료 기준","hero3.h":"무균 시술실과 숙련된 전문 인력","hero3.p":"여드름·기미·흉터·리프팅까지 프로토콜대로 진행하고 매회 경과를 기록합니다.",
+"hero.btn1":"상담 예약","hero.btn2":"시술 보기",
+"trust1":"체계적으로 교육받은 의료진과 시술진","trust2":"피부별 맞춤 프로그램","trust3":"수입 하이테크 장비","trust4":"의료 수준의 무균 공정","trust5":"시술 후 사후 관리",
+"about.k":"소개","about.h":"Thiện Minh Center",
+"about.p1":"다낭 타인케구 레딘리 89번지에 위치한 하이테크 에스테틱 센터로, 앞선 기술과 세심한 서비스로 기대 이상의 결과를 만듭니다.",
+"about.p2":"모든 고객은 피부 분석과 1:1 상담을 거쳐 본인만의 프로그램을 받습니다. 모든 피부에 같은 코스를 적용하지 않습니다. 장비는 수입품이며, 과정은 의료 기준을 따르고 결과는 매회 기록합니다.",
+"about.p3":"센터는 한국 및 상하이 의료 파트너와 전문 협약을 체결했으며, The Face Beauty Vietnam에서 2026 우수 뷰티 브랜드로 선정되었습니다.",
+"stat1":"페이스북 팔로워","stat2":"분석과 상담","stat3":"맞춤 프로그램","stat4":"우수 뷰티 브랜드",
+"spec.t":"전문 분야","spec.s":"센터의 세 가지 주요 시술 분야로, 각각 전용 시술실과 장비를 갖추고 있습니다.","spec.btn":"자세히 보기",
+"spec1.t":"피부 관리","spec1.m":"피부 관리실에서 진행","spec1.a":"14단계 하이드라스킨 테라피","spec1.b":"의료 기준 여드름 압출","spec1.c":"바디 브라이트닝",
+"spec2.t":"피부과 — 하이테크","spec2.m":"시술실에서 진행","spec2.a":"피코슈어 레이저 기미 치료","spec2.b":"흉터 개선 레이저","spec2.c":"IPRF 기미 치료",
+"spec3.t":"리프팅 — 안티에이징","spec3.m":"테라피실에서 진행","spec3.a":"HIFU 포커스 듀얼 리프팅","spec3.b":"이중턱 라인 정리","spec3.c":"비침습 안티에이징",
+"sv.t":"대표 시술","sv.s":"표시 가격은 현재 진행 중인 프로그램 기준입니다. 정확한 견적은 핫라인으로 문의해 주세요.",
+"sv1.t":"의료 기준 여드름 압출","sv1.d":"15단계 과정: 클렌징, 스팀, 압출, 소독, 이온 도입, 생물학적 광 조사.",
+"sv2.t":"여드름 근본 케어","sv2.d":"유럽 더마코스메틱을 사용하는 과학적 프로토콜과 항균 광 조사로 피부를 진정시킵니다.",
+"sv3.t":"기미 — 피코슈어","sv3.d":"초단파 펄스로 색소를 정확한 층에서 분해하여 건강한 조직의 손상을 최소화합니다.",
+"sv4.t":"흉터 개선 레이저","sv4.d":"콜라겐 재생을 유도해 흉터 바닥을 단계별로 채우며, 전후 결과를 평가합니다.",
+"sv5.t":"HIFU 리프팅","sv5.d":"포커스 듀얼 초음파가 SMAS층까지 도달해 턱선을 정리합니다. 절개가 없습니다.",
+"sv6.t":"하이드라스킨 테라피","sv6.d":"14단계 풀코스: 피부 분석, H2O 다층 딥클렌징, 리프팅 마사지, 산소 분사, 골드 콜라겐 마스크.",
+"sv7.t":"색소·착색 개선","sv7.d":"여드름 자국과 겨드랑이·비키니라인·팔꿈치 착색을 개선해 균일한 피부톤으로 되돌립니다.",
+"sv8.t":"브라이트닝 2–3톤","sv8.d":"첫 회부터 눈에 띄며 각질이 일어나지 않고 햇빛에 민감해지지 않습니다. 민감성 피부에도 적합합니다.",
+"btn.call":"전화 상담","btn.more":"자세히",
+"proc.t":"표준화된 진행 과정","proc.s":"모든 고객에게 적용되는 여섯 단계로, 가장 작은 시술에도 생략하지 않습니다.",
+"p1.t":"접수 및 니즈 파악","p1.d":"원하는 바, 현재 상태, 알레르기 이력과 주의해야 할 점을 기록합니다.",
+"p2.t":"피부 분석과 상태 평가","p2.d":"육안 판단이 아니라 고성능 장비로 피부 깊은 층까지 확인합니다.",
+"p3.t":"맞춤 프로그램 상담","p3.d":"코스 구성, 횟수, 소요 시간과 예상 결과를 제안하고 가격을 명확히 안내합니다.",
+"p4.t":"시술 전 안전 점검","p4.d":"전문성이 요구되는 시술은 사전에 위험 요인을 선별합니다.",
+"p5.t":"표준 절차대로 시술","p5.d":"무균 환경에서 소독된 기구로 정해진 순서에 따라 진행합니다.",
+"p6.t":"사후 관리 안내와 경과 추적","p6.d":"홈케어를 안내하고 재방문 일정을 잡으며 매회 경과를 기록합니다.",
+"fac.t":"시설 안내","fac.s":"리조트처럼 설계했습니다. 넓은 라운지, 독립된 시술실, 동선이 분리된 통로.",
+"g1":"라운지","g2":"접견 공간","g3":"프런트","g4":"시술실","g5":"회복실","g6":"피부 관리실","g7":"커플 테라피실","g8":"상담실","g9":"VIP실","g10":"라운지 및 휴식 공간","g11":"복도","g12":"프라이빗 공간",
+"res.t":"고객 결과","res.s":"센터에서 직접 촬영했으며, 시술 전후 동일한 조명 조건에서 찍었습니다.",
+"r1.t":"여드름 피부 케어","r1.d":"의료 기준 코스 전후","r2.t":"맞춤 프로그램","r2.d":"피부 타입별 여드름 관리","r3.t":"IPRF 기미 치료","r3.d":"레이저와 메조테라피 병행","r4.t":"색소 개선","r4.d":"더 밝고 균일한 피부톤",
+"res.note":"* 결과는 체질, 초기 피부 상태, 코스 이행 정도에 따라 다를 수 있습니다.",
+"news.t":"소식 및 행사",
+"n1.k":"협약","n1.t":"상하이 — 한국 병원과 협약 체결","n1.d":"기술 이전과 전문 인력 교육의 길을 열었습니다.",
+"n2.k":"선정","n2.t":"The Face Beauty Vietnam의 Thiện Minh Center","n2.d":"신뢰받는 의료진, 전문가, 뷰티 브랜드와 함께했습니다.",
+"n3.k":"수상","n3.t":"2026 우수 뷰티 브랜드","n3.d":"기술 투자와 시술 절차 표준화에 대한 노력을 인정받았습니다.",
+"n4.k":"활동","n4.t":"1:1 상담, 시술보다 경청이 먼저","n4.d":"모든 고객은 시작 전 피부 분석과 개별 상담을 받습니다.",
+"bk.t":"상담 예약","bk.s":"정보를 남겨 주시면 무료 피부 분석과 상담 일정을 잡기 위해 연락드립니다.",
+"bk.addr":"주소:","bk.hot":"핫라인:","bk.mail":"이메일:","bk.hours":"영업시간:","bk.hoursv":"연중무휴, 매일 운영","bk.fb":"페이스북:",
+"bk.ft":"상담 신청","bk.ok":"접수되었습니다. 곧 연락드리겠습니다.",
+"f.name":"이름","f.phone":"전화번호","f.sv":"관심 있는 시술","f.time":"희망 시간","f.note":"피부 상태 / 메모","f.other":"기타 시술","f.submit":"신청하기",
+"ft.desc":"다낭의 하이테크 에스테틱 센터로, 피부 치료와 비수술 리프팅을 전문으로 합니다.","ft.links":"바로가기",
+"ft.bot":"© 2026 Thiện Minh Center. 본 웹사이트의 정보는 참고용이며 의사의 진단을 대신하지 않습니다.",
+"m.call":"전화하기","m.book":"예약",
+"pop.t":"이달의 혜택","pop.s":"연락처를 남겨 주시면 무료 상담 후 혜택 자리를 잡아 드립니다.",
+"pop.phone":"전화번호를 입력하세요","pop.name":"이름을 입력하세요","pop.btn":"확인","pop.ok":"접수되었습니다. 곧 연락드리겠습니다.",
+"promo1.b":"여드름 케어 199K","promo1.s":"겨드랑이 제모 1회 무료",
+"promo2.b":"14단계 하이드라스킨 299K","promo2.s":"목·어깨 마사지와 두피 스파 증정"
+}
+};
+
+var LANGS={vi:{flag:"🇻🇳",name:"Tiếng Việt",code:"vi"},en:{flag:"🇬🇧",name:"English",code:"en"},
+  zh:{flag:"🇨🇳",name:"中文",code:"zh-CN"},ko:{flag:"🇰🇷",name:"한국어",code:"ko"}};
+
+/* Lưu bản tiếng Việt gốc để quay lại được */
 (function(){
-  var track=document.getElementById('heroTrack'), nav=document.getElementById('heroNav');
-  var slides=track.children, timer=null;
-  for(var i=0;i<slides.length;i++){
-    (function(i){
-      var b=document.createElement('button');
-      b.setAttribute('aria-label','Ảnh '+(i+1));
-      b.onclick=function(){go(i);rest();};
-      nav.appendChild(b);
-    })(i);
-  }
-  function go(i){ track.scrollTo({left:track.clientWidth*i, behavior:'smooth'}); mark(i); }
-  function mark(i){ for(var k=0;k<nav.children.length;k++) nav.children[k].setAttribute('aria-current', k===i?'true':'false'); }
-  function cur(){ return Math.round(track.scrollLeft/track.clientWidth); }
-  function rest(){ clearInterval(timer); timer=setInterval(function(){ go((cur()+1)%slides.length); }, 6000); }
-  track.addEventListener('scroll', function(){ mark(cur()); });
-  document.addEventListener('keydown', function(e){
-    if(e.key==='ArrowRight'){ go(Math.min(cur()+1,slides.length-1)); rest(); }
-    if(e.key==='ArrowLeft'){ go(Math.max(cur()-1,0)); rest(); }
+  var d=I18N.vi;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n"); if(!(k in d)) d[k]=el.textContent;
   });
-  mark(0); rest();
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
+    var k=el.getAttribute("data-i18n-ph"); if(!(k in d)) d[k]=el.getAttribute("placeholder");
+  });
 })();
 
-// Booking form
-document.getElementById('bookForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  var n=document.getElementById('f-name').value.trim();
-  var p=document.getElementById('f-phone').value.trim();
-  if(!n || p.replace(/\D/g,'').length<9){ alertBox('Vui lòng nhập họ tên và số điện thoại hợp lệ.'); return; }
-  document.getElementById('okMsg').style.display='block';
-  this.reset();
-  document.getElementById('okMsg').scrollIntoView({behavior:'smooth',block:'center'});
-});
-function alertBox(msg){
-  var o=document.getElementById('okMsg');
-  o.style.display='block'; o.style.background='#fdeaea'; o.style.borderColor='#f1b9b9'; o.style.color='#9c2b2b';
-  o.textContent=msg;
+var cjkLoaded={};
+function loadCjkFont(lang){
+  var fam = lang==="ko" ? "Noto+Sans+KR" : lang==="zh" ? "Noto+Sans+SC" : null;
+  if(!fam || cjkLoaded[fam]) return;
+  cjkLoaded[fam]=1;
+  var l=document.createElement("link"); l.rel="stylesheet";
+  l.href="https://fonts.googleapis.com/css2?family="+fam+":wght@400;500;700&display=swap";
+  document.head.appendChild(l);
+  var f = lang==="ko" ? "'Noto Sans KR'" : "'Noto Sans SC'";
+  var s=document.createElement("style");
+  s.textContent=":root{--ff-b:"+f+",'Be Vietnam Pro',system-ui,sans-serif;--ff-d:"+f+",'Playfair Display',serif}";
+  document.head.appendChild(s);
 }
+
+function setLang(lang){
+  if(!LANGS[lang]) lang="vi";
+  var d=I18N[lang]||{}, vi=I18N.vi;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n"); var v=(k in d)?d[k]:vi[k];
+    if(v!=null) el.textContent=v;
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
+    var k=el.getAttribute("data-i18n-ph"); var v=(k in d)?d[k]:vi[k];
+    if(v!=null) el.setAttribute("placeholder",v);
+  });
+  document.documentElement.lang=LANGS[lang].code;
+  document.getElementById("langFlag").textContent=LANGS[lang].flag;
+  document.getElementById("langName").textContent=LANGS[lang].name;
+  document.querySelectorAll("#langMenu button").forEach(function(b){
+    b.setAttribute("aria-current", b.getAttribute("data-lang")===lang ? "true":"false");
+  });
+  if(lang==="zh"||lang==="ko") loadCjkFont(lang);
+  try{ localStorage.setItem("tm_lang",lang); }catch(e){}
+}
+
+/* ===================== Màn chọn ngôn ngữ ===================== */
+(function(){
+  var gate=document.getElementById("gate"), saved=null;
+  try{ saved=localStorage.getItem("tm_lang"); }catch(e){}
+  if(saved && LANGS[saved]){ setLang(saved); gate.classList.add("hide"); }
+  else { setLang("vi"); }
+  gate.querySelectorAll("button[data-lang]").forEach(function(b){
+    b.addEventListener("click",function(){ setLang(b.getAttribute("data-lang")); gate.classList.add("hide"); });
+  });
+})();
+
+/* ===================== Dropdown đổi ngôn ngữ ===================== */
+(function(){
+  var btn=document.getElementById("langBtn"), menu=document.getElementById("langMenu");
+  btn.addEventListener("click",function(e){
+    e.stopPropagation();
+    var open=menu.classList.toggle("open");
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  menu.querySelectorAll("button[data-lang]").forEach(function(b){
+    b.addEventListener("click",function(){
+      setLang(b.getAttribute("data-lang"));
+      menu.classList.remove("open"); btn.setAttribute("aria-expanded","false");
+    });
+  });
+  document.addEventListener("click",function(){ menu.classList.remove("open"); btn.setAttribute("aria-expanded","false"); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") menu.classList.remove("open"); });
+})();
+
+/* ===================== Thông điệp xoay vòng dưới ảnh bìa ===================== */
+(function(){
+  var msgs=document.getElementById("cbMsgs").children, nav=document.getElementById("heroNav");
+  var n=msgs.length, at=0, timer=null;
+  for(var i=0;i<n;i++){ (function(i){
+    var b=document.createElement("button"); b.setAttribute("aria-label","Thông điệp "+(i+1));
+    b.onclick=function(){ go(i); rest(); }; nav.appendChild(b);
+  })(i); }
+  function go(i){
+    at=(i+n)%n;
+    for(var k=0;k<n;k++){
+      msgs[k].classList.toggle("on",k===at);
+      nav.children[k].setAttribute("aria-current",k===at?"true":"false");
+    }
+  }
+  function rest(){ clearInterval(timer); timer=setInterval(function(){ go(at+1); },6500); }
+  document.addEventListener("keydown",function(e){
+    if(e.key==="ArrowRight"){ go(at+1); rest(); }
+    if(e.key==="ArrowLeft"){ go(at-1); rest(); }
+  });
+  go(0); rest();
+})();
+
+/* ===================== Popup hiện khi lướt ===================== */
+(function(){
+  var pop=document.getElementById("pop"), shown=false, closed=false;
+  try{ if(sessionStorage.getItem("tm_pop")==="1") closed=true; }catch(e){}
+  function close(){
+    pop.classList.remove("show"); closed=true;
+    try{ sessionStorage.setItem("tm_pop","1"); }catch(e){}
+  }
+  function maybeShow(){
+    if(shown||closed) return;
+    if(!document.getElementById("gate").classList.contains("hide")) return;
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    var deep = window.scrollY > Math.min(1000, window.innerHeight*1.1) || (h>0 && window.scrollY/h > 0.2);
+    if(deep){ shown=true; pop.classList.add("show"); }
+  }
+  window.addEventListener("scroll",maybeShow,{passive:true});
+  document.getElementById("popX").addEventListener("click",close);
+  pop.addEventListener("click",function(e){ if(e.target===pop) close(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&pop.classList.contains("show")) close(); });
+
+  document.getElementById("popForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var p=document.getElementById("p-phone");
+    if(p.value.replace(/\D/g,"").length<9){ p.focus(); p.style.borderColor="#d05252"; return; }
+    p.style.borderColor="";
+    document.getElementById("popOk").style.display="block";
+    this.reset();
+    setTimeout(close,2200);
+  });
+})();
+
+/* ===================== Form đặt lịch ===================== */
+document.getElementById("bookForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=document.getElementById("f-name"), p=document.getElementById("f-phone");
+  if(!n.value.trim()){ n.focus(); n.style.borderColor="#d05252"; return; }
+  if(p.value.replace(/\D/g,"").length<9){ p.focus(); p.style.borderColor="#d05252"; return; }
+  n.style.borderColor=""; p.style.borderColor="";
+  var ok=document.getElementById("okMsg");
+  ok.style.display="block"; this.reset();
+  ok.scrollIntoView({behavior:"smooth",block:"center"});
+});
 </script>
 
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
