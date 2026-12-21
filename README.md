@@ -3,7 +3,7 @@
 Landing page một trang cho **Thiện Minh Center – Hệ thống thẩm mỹ công nghệ cao Đà Nẵng**.
 
 - Địa chỉ: 89 Lê Đình Lý, Q. Thanh Khê, TP. Đà Nẵng
-- Hotline: 0911 110 562 – 0345 645 793
+- Hotline: 0345 645 793
 - Fanpage: https://www.facebook.com/Godivakoreadanang
 
 ## Nội dung trang
