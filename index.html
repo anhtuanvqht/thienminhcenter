@@ -8,10 +8,10 @@
 <meta name="claude:search" content="Trang chủ đa ngôn ngữ của Thiện Minh Center, hệ thống thẩm mỹ công nghệ cao tại 89 Lê Đình Lý, Thanh Khê, Đà Nẵng. Khách chọn tiếng Việt, Anh, Trung hoặc Hàn khi vào, xem chuyên khoa, dịch vụ điều trị da, quy trình 6 bước, cơ sở vật chất, kết quả trước sau, và để lại số điện thoại qua popup đặt lịch. Giao diện xanh dương - vàng đồng, chữ serif, bố cục giống website thẩm mỹ viện Hàn Quốc.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#07224A;--blue:#0B2E5E;--blue2:#15529C;--blue3:#2B7BD4;--blue-50:#EEF4FC;--gold:#C8A24A;--gold2:#E6CA85;--ink:#132236;--muted:#5d6e84;--line:#dfe7f2;--r:16px;
---ff-d:"Playfair Display",Georgia,"Times New Roman",serif;--ff-b:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif}
+--ff-d:"Playfair Display",Georgia,"Times New Roman",serif;--ff-b:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif;--ff-s:"Great Vibes","Playfair Display",cursive}
 *{box-sizing:border-box}
 body{margin:0;font-family:var(--ff-b);color:var(--ink);background:#fff;line-height:1.68;font-size:16px;font-weight:400}
 img{max-width:100%;display:block}
@@ -149,7 +149,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 .cb-msg{display:none}
 .cb-msg.on{display:block;animation:fadeUp .5s ease}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.cb-msg .k{font-size:11px;letter-spacing:4.5px;text-transform:uppercase;color:var(--gold2);margin-bottom:9px;font-weight:600}
+.cb-msg .k{font-family:var(--ff-s);font-size:clamp(24px,2.6vw,31px);letter-spacing:.5px;color:var(--gold2);margin-bottom:4px;font-weight:400;line-height:1.15}
 .cb-msg h1{margin:0 0 9px;font-size:clamp(21px,2.9vw,33px);line-height:1.26;font-weight:600}
 .cb-msg p{margin:0;font-size:clamp(13px,1.4vw,15.5px);color:#c6dcf1;font-weight:300;max-width:620px}
 .cb-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
@@ -225,6 +225,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 
 <style>
 /* ---------- Tiêu đề section kiểu Seoul Center ---------- */
+.st-pre{display:block;text-align:center;font-family:var(--ff-s);font-size:clamp(26px,3vw,34px);color:var(--gold);line-height:1.1;margin:0 0 2px;font-weight:400}
 .st{text-align:center;margin:0 0 10px;font-size:clamp(23px,3.3vw,36px);color:var(--blue);font-weight:600;
   display:flex;align-items:center;justify-content:center;gap:18px}
 .st::before,.st::after{content:"";height:1px;flex:0 1 110px;background:linear-gradient(90deg,transparent,var(--gold))}
@@ -237,7 +238,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 /* ---------- Giới thiệu ---------- */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .about-grid img{border-radius:var(--r);box-shadow:0 18px 40px rgba(7,34,74,.16)}
-.about .k{color:var(--gold);font-weight:600;letter-spacing:2.6px;margin-bottom:12px;text-transform:uppercase;font-size:11.5px}
+.about .k{font-family:var(--ff-s);color:var(--gold);font-weight:400;letter-spacing:.5px;margin-bottom:4px;font-size:clamp(26px,3vw,33px);line-height:1.15}
 .about h2{font-size:clamp(23px,3.1vw,34px);color:var(--blue);margin:0 0 16px;font-weight:600}
 .about p{color:var(--muted);margin:0 0 14px;font-weight:300}
 .about p b{color:var(--ink);font-weight:600}
@@ -284,6 +285,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 @media(max-width:980px){.spec-grid{grid-template-columns:1fr;gap:16px}}
 </style>
 <section class="sec spec" id="chuyen-khoa"><div class="wrap">
+  <span class="st-pre">Thiện Minh Center</span>
   <h2 class="st" data-i18n="spec.t">Chuyên khoa</h2>
   <p class="ss" data-i18n="spec.s">Ba nhóm điều trị chính tại trung tâm, mỗi nhóm có phòng và thiết bị riêng.</p>
   <div class="spec-grid">
@@ -336,6 +338,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 @media(max-width:1000px){.sv-grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 <section class="sec" id="dich-vu"><div class="wrap">
+  <span class="st-pre">Thiện Minh Center</span>
   <h2 class="st" data-i18n="sv.t">Dịch vụ nổi bật</h2>
   <p class="ss" data-i18n="sv.s">Giá niêm yết theo chương trình đang chạy. Gọi hotline để được báo giá chính xác theo tình trạng da.</p>
   <div class="sv-grid">
@@ -382,6 +385,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 @media(max-width:560px){.proc-grid{grid-template-columns:1fr}}
 </style>
 <section class="sec proc" id="quy-trinh"><div class="wrap">
+  <span class="st-pre">Thiện Minh Center</span>
   <h2 class="st" data-i18n="proc.t">Quy trình chuẩn hoá</h2>
   <p class="ss" data-i18n="proc.s">Sáu bước áp dụng cho mọi khách hàng, không bỏ bước dù là dịch vụ nhỏ nhất.</p>
   <div class="proc-grid">
@@ -406,6 +410,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 @media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:9px}.gal figcaption{font-size:10.5px;padding:16px 8px 7px}}
 </style>
 <section class="sec" id="co-so" style="background:var(--blue-50)"><div class="wrap">
+  <span class="st-pre">Thiện Minh Center</span>
   <h2 class="st" data-i18n="fac.t">Cơ sở vật chất</h2>
   <p class="ss" data-i18n="fac.s">Không gian thiết kế theo hướng nghỉ dưỡng: sảnh chờ rộng, phòng điều trị riêng biệt, lối đi tách luồng.</p>
   <div class="gal">
@@ -434,6 +439,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 @media(max-width:900px){.ba{grid-template-columns:repeat(2,1fr);gap:11px}.ba figcaption{padding:9px 11px;font-size:12px}}
 </style>
 <section class="sec" id="ket-qua"><div class="wrap">
+  <span class="st-pre">Thiện Minh Center</span>
   <h2 class="st" data-i18n="res.t">Kết quả khách hàng</h2>
   <p class="ss" data-i18n="res.s">Hình ảnh thực tế tại trung tâm, chụp cùng điều kiện ánh sáng trước và sau liệu trình.</p>
   <div class="ba">
@@ -459,6 +465,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
   .news p{font-size:12px;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 </style>
 <section class="sec" id="tin-tuc" style="background:var(--blue-50)"><div class="wrap">
+  <span class="st-pre">Thiện Minh Center</span>
   <h2 class="st" data-i18n="news.t">Tin tức &amp; sự kiện</h2>
   <div class="news">
     <article><img src="img/news-1.jpg" alt="Lễ ký kết hợp tác" loading="lazy" srcset="img/sm/news-1.jpg 760w, img/news-1.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async">
@@ -837,7 +844,7 @@ function loadCjkFont(lang){
   document.head.appendChild(l);
   var f = lang==="ko" ? "'Noto Sans KR'" : "'Noto Sans SC'";
   var s=document.createElement("style");
-  s.textContent=":root{--ff-b:"+f+",'Be Vietnam Pro',system-ui,sans-serif;--ff-d:"+f+",'Playfair Display',serif}";
+  s.textContent=":root{--ff-b:"+f+",'Be Vietnam Pro',system-ui,sans-serif;--ff-d:"+f+",'Playfair Display',serif;--ff-s:"+f+",'Playfair Display',serif}";
   document.head.appendChild(s);
 }
 
