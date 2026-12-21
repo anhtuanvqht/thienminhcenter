@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B2E5E">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <title>Thiện Minh Center - Hệ thống thẩm mỹ công nghệ cao Đà Nẵng</title>
-<meta name="claude:search" content="Trang chủ đa ngôn ngữ của Thiện Minh Center, hệ thống thẩm mỹ công nghệ cao tại 89 Lê Đình Lý, Thanh Khê, Đà Nẵng. Khách chọn tiếng Việt, Anh, Trung hoặc Hàn khi vào, xem chuyên khoa, dịch vụ điều trị da, quy trình 6 bước, cơ sở vật chất, kết quả trước sau, và để lại số điện thoại qua popup đặt lịch. Giao diện xanh dương - vàng đồng, chữ serif, bố cục giống website thẩm mỹ viện Hàn Quốc.">
+<meta name="claude:search" content="Trang chủ đa ngôn ngữ của Thiện Minh Center, hệ thống thẩm mỹ công nghệ cao tại 89 Lê Đình Lý, Thanh Khê, Đà Nẵng. Khách đổi được tiếng Việt, Anh, Trung, Hàn ở đầu trang, xem chuyên khoa, dịch vụ điều trị da, quy trình 6 bước, cơ sở vật chất, kết quả trước sau, và để lại số điện thoại qua popup đặt lịch. Giao diện xanh dương - vàng đồng, chữ serif, bố cục giống website thẩm mỹ viện Hàn Quốc.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -27,34 +30,6 @@ h1,h2,h3,.ff-d{font-family:var(--ff-d);font-weight:700;letter-spacing:.2px}
 </style>
 </head>
 <body>
-
-<style>
-/* ---------- Màn chọn ngôn ngữ ---------- */
-#gate{position:fixed;inset:0;z-index:999;background:linear-gradient(140deg,var(--navy),var(--blue2));
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:24px;text-align:center}
-#gate.hide{display:none}
-#gate img{width:260px;height:auto;object-fit:contain;background:#fff;border-radius:14px;padding:14px 18px}
-#gate .gt{font-family:var(--ff-d);color:#fff;font-size:clamp(19px,3vw,27px);line-height:1.5;max-width:720px}
-#gate .gt em{display:block;font-style:normal;font-family:var(--ff-b);font-size:13px;letter-spacing:3px;
-  text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
-.gl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:100%;max-width:640px}
-.gl button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:14px;
-  color:#fff;padding:18px 8px;cursor:pointer;font-family:var(--ff-b);font-size:14px;font-weight:600;
-  display:flex;flex-direction:column;align-items:center;gap:8px;transition:background .2s,transform .2s}
-.gl button:hover{background:rgba(255,255,255,.22);transform:translateY(-3px)}
-.gl .fg{font-size:30px;line-height:1}
-@media(max-width:620px){.gl{grid-template-columns:repeat(2,1fr)}#gate img{width:200px;padding:10px 14px}}
-</style>
-<div id="gate">
-  <img src="img/logo-wide.jpg" alt="Thiện Minh Center" srcset="img/sm/logo-wide.jpg 420w, img/logo-wide.jpg 700w" sizes="(max-width:860px) 160px, 240px" decoding="async">
-  <div class="gt"><em>Thiện Minh Center</em>Chọn ngôn ngữ · Select language · 选择语言 · 언어 선택</div>
-  <div class="gl">
-    <button data-lang="vi"><span class="fg">🇻🇳</span>Tiếng Việt</button>
-    <button data-lang="en"><span class="fg">🇬🇧</span>English</button>
-    <button data-lang="zh"><span class="fg">🇨🇳</span>中文</button>
-    <button data-lang="ko"><span class="fg">🇰🇷</span>한국어</button>
-  </div>
-</div>
 
 <style>
 /* ---------- Top bar + logo giữa + chọn ngôn ngữ ---------- */
@@ -342,7 +317,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
   <h2 class="st" data-i18n="sv.t">Dịch vụ nổi bật</h2>
   <p class="ss" data-i18n="sv.s">Giá niêm yết theo chương trình đang chạy. Gọi hotline để được báo giá chính xác theo tình trạng da.</p>
   <div class="sv-grid">
-    <article class="sv"><div class="sv-img"><span class="sv-price">49K</span><img src="img/sv-mun.jpg" alt="Lấy nhân mụn chuẩn y khoa" loading="lazy" srcset="img/sm/sv-mun.jpg 760w, img/sv-mun.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
+    <article class="sv"><div class="sv-img"><img src="img/sv-mun.jpg" alt="Lấy nhân mụn chuẩn y khoa" loading="lazy" srcset="img/sm/sv-mun.jpg 760w, img/sv-mun.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
       <div class="sv-body"><h3 data-i18n="sv1.t">Lấy nhân mụn chuẩn y khoa</h3><p data-i18n="sv1.d">Quy trình 15 bước: làm sạch, xông, lấy nhân, sát khuẩn, điện di và ánh sáng sinh học.</p>
       <div class="sv-act"><a class="btn btn-p" href="tel:0345645793" data-i18n="btn.call">Gọi tư vấn</a><a class="btn btn-l" href="#dat-lich" data-i18n="btn.more">Tìm hiểu</a></div></div></article>
     <article class="sv"><div class="sv-img"><span class="sv-price">199K</span><img src="img/sv-trimun.jpg" alt="Trị mụn tận gốc" loading="lazy" srcset="img/sm/sv-trimun.jpg 760w, img/sv-trimun.jpg 1400w" sizes="(max-width:1000px) 50vw, 25vw" decoding="async"></div>
@@ -431,7 +406,7 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
 
 <style>
 /* ---------- Kết quả ---------- */
-.ba{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ba{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .ba figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
 .ba figcaption{padding:12px 14px;font-size:13px;color:var(--muted);font-weight:300}
 .ba figcaption b{display:block;color:var(--blue);font-size:15px;margin-bottom:2px;font-family:var(--ff-d)}
@@ -443,7 +418,6 @@ nav a:hover{background:rgba(255,255,255,.14);color:var(--gold2)}
   <h2 class="st" data-i18n="res.t">Kết quả khách hàng</h2>
   <p class="ss" data-i18n="res.s">Hình ảnh thực tế tại trung tâm, chụp cùng điều kiện ánh sáng trước và sau liệu trình.</p>
   <div class="ba">
-    <figure><img src="img/ba-4.jpg" alt="Trước và sau điều trị da mụn" loading="lazy" srcset="img/sm/ba-4.jpg 760w, img/ba-4.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r1.t">Điều trị da mụn</b><span data-i18n="r1.d">Trước – sau liệu trình chuẩn y khoa</span></figcaption></figure>
     <figure><img src="img/ba-3.jpg" alt="Phác đồ cá nhân hoá" loading="lazy" srcset="img/sm/ba-3.jpg 760w, img/ba-3.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r2.t">Phác đồ cá nhân hoá</b><span data-i18n="r2.d">Xử lý mụn theo từng loại da</span></figcaption></figure>
     <figure><img src="img/ba-2.jpg" alt="Điều trị nám IPRF" loading="lazy" srcset="img/sm/ba-2.jpg 760w, img/ba-2.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r3.t">Điều trị nám IPRF</b><span data-i18n="r3.d">Kết hợp Laser – Mesotherapy</span></figcaption></figure>
     <figure><img src="img/ba-1.jpg" alt="Cải thiện sắc tố" loading="lazy" srcset="img/sm/ba-1.jpg 760w, img/ba-1.jpg 1400w" sizes="(max-width:900px) 50vw, 25vw" decoding="async"><figcaption><b data-i18n="r4.t">Cải thiện sắc tố</b><span data-i18n="r4.d">Da sáng đều màu hơn</span></figcaption></figure>
@@ -869,15 +843,11 @@ function setLang(lang){
   try{ localStorage.setItem("tm_lang",lang); }catch(e){}
 }
 
-/* ===================== Màn chọn ngôn ngữ ===================== */
+/* ===================== Khởi tạo ngôn ngữ ===================== */
 (function(){
-  var gate=document.getElementById("gate"), saved=null;
+  var saved=null;
   try{ saved=localStorage.getItem("tm_lang"); }catch(e){}
-  if(saved && LANGS[saved]){ setLang(saved); gate.classList.add("hide"); }
-  else { setLang("vi"); }
-  gate.querySelectorAll("button[data-lang]").forEach(function(b){
-    b.addEventListener("click",function(){ setLang(b.getAttribute("data-lang")); gate.classList.add("hide"); });
-  });
+  setLang(saved && LANGS[saved] ? saved : "vi");
 })();
 
 /* ===================== Dropdown đổi ngôn ngữ ===================== */
@@ -931,7 +901,6 @@ function setLang(lang){
   }
   function maybeShow(){
     if(shown||closed) return;
-    if(!document.getElementById("gate").classList.contains("hide")) return;
     var h=document.documentElement.scrollHeight-window.innerHeight;
     var deep = window.scrollY > Math.min(1000, window.innerHeight*1.1) || (h>0 && window.scrollY/h > 0.2);
     if(deep){ shown=true; pop.classList.add("show"); }
