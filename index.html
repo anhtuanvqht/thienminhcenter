@@ -1025,11 +1025,31 @@ function setLang(lang){
     var p=document.getElementById("p-phone");
     if(p.value.replace(/\D/g,"").length<9){ p.focus(); p.style.borderColor="#d05252"; return; }
     p.style.borderColor="";
+    sendLead({
+      ten: document.getElementById("p-name").value.trim(),
+      sdt: p.value.trim(),
+      dichvu: "(popup ưu đãi)",
+      ghichu: "",
+      nguon: "popup"
+    });
     document.getElementById("popOk").style.display="block";
     this.reset();
     setTimeout(close,2200);
   });
 })();
+
+/* ============ Gửi thông tin đăng ký về Google Sheet ============ */
+var FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbyxXm_7UMGSMw8Fq2P2IlbxeZmMgeEE81abGnWXUYwLCCpRBwSfwAH4GbX5VqlqN87Mww/exec";
+function sendLead(data){
+  try{
+    var body=new URLSearchParams();
+    Object.keys(data).forEach(function(k){ body.append(k, data[k]==null?"":String(data[k])); });
+    body.append("lang", document.documentElement.lang||"vi");
+    body.append("trang", location.pathname||"/");
+    return fetch(FORM_ENDPOINT,{method:"POST",mode:"no-cors",body:body})
+      .catch(function(err){ console.error("Không gửi được đăng ký:",err); });
+  }catch(e){ console.error("Không gửi được đăng ký:",e); }
+}
 
 /* ===================== Form đặt lịch ===================== */
 document.getElementById("bookForm").addEventListener("submit",function(e){
@@ -1038,6 +1058,14 @@ document.getElementById("bookForm").addEventListener("submit",function(e){
   if(!n.value.trim()){ n.focus(); n.style.borderColor="#d05252"; return; }
   if(p.value.replace(/\D/g,"").length<9){ p.focus(); p.style.borderColor="#d05252"; return; }
   n.style.borderColor=""; p.style.borderColor="";
+  sendLead({
+    ten: n.value.trim(),
+    sdt: p.value.trim(),
+    dichvu: document.getElementById("f-sv").value,
+    ghichu: [document.getElementById("f-time").value.trim(),
+             document.getElementById("f-note").value.trim()].filter(Boolean).join(" | "),
+    nguon: "form-dat-lich"
+  });
   var ok=document.getElementById("okMsg");
   ok.style.display="block"; this.reset();
   ok.scrollIntoView({behavior:"smooth",block:"center"});
